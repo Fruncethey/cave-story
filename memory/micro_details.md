@@ -3,10 +3,13 @@
 ## Codes, Frequencies & Numbers
 - **Tunnel 7-B:** Maintenance spur leading from Ash-Market Platform 7 toward the outer Cold Sidings.
 - **M.M.:** Tiny scratched initials on the copper clasp of Pako's mother's bracelet.
+- **Mile 9 Switch-Lever:** Frozen stiff since Tuesday (per Old Brann).
+- **Mile-Marker 14:** Destination in the Cold Sidings — abandoned relay shack with a green lantern hanging crooked on the hinge. Drop canister in the chute, ring the bell twice, don't stick around.
 
 ## Objects Left Behind / Environmental Changes
 - **Pako's Rail-Skiff (*"Spark-Rat"*):** Chained to the iron bollard at the edge of Platform 7.
 - **Sealed Tin Canister (Old Brann's Job):** Riveted brass-and-tin courier tube stamped with an unfamiliar three-ringed wax seal; faintly humming inside.
+- **Payment:** 150 brass chits paid upfront (150 more owed on return before midnight).
 
 ## Character Quirks, Scars & Sensory Details
 - **Pako's Goggles:** Left lens has a hairline crack near the bottom edge.
@@ -15,4 +18,6 @@
 - **Old Brann's Smell:** Coal-tar and peppermint oil.
 
 ## Promises, Lies & Exact Phrasing
-- *(None spoken yet — Scene 1 just opened)*
+- **Old Brann:** *"Triple pay. Half now, half when your boots hit my platform again before midnight."*
+- **Old Brann's Warning:** *"If you see anyone wearing a white-chalk armband near the border-gate, keep your lantern shuttered and roll right past."*
+- **Pako:** *"Triple pay? Sounds good. Leave it to me, Ol' Brann."*
