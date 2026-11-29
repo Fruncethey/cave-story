@@ -124,3 +124,11 @@ Nia's eyebrows shoot up, a flash of indignation cutting straight through her shi
 "Bum?!" she shoots back, rubbing her frost-veined left wrist against her slicker. "Look who's talking, grease-face—my skiff threw a bearing two miles back and my striker snapped in half!"
 
 She steps closer to the edge of Pako's warm lantern light, squinting at the tilted handcar still half-blocking the track. "I'm **Nia**, by the way. And yeah—unless you're planning to leave me to freeze in a brick closet, I can help you shove that wreck clear. Where are you headed anyway? Past the border-gate?"
+
+> **Pako:** "Uh some mile 14 or something"
+
+Nia blinks, letting out a short, disbelief-filled cloud of frost. "Mile 14? Out in the Cold Sidings? Nobody rides past the dead relay solo unless someone's paying stupid money."
+
+Her grey eyes flick briefly toward the humming three-ringed canister strapped to Pako's gear—then drop to the **dented `SECTOR 4-C` brass tag** glinting in the frost near his boot.
+
+"Hey—that Hollow dropped something," she says, nodding toward the tag before bracing both hands against the rusted frame of the derailed handcar. "Grab it if you want it, then help me tip this wreck off the rail before whatever else heard that boom comes looking."
