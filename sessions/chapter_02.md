@@ -33,3 +33,13 @@ Ten paces away by a hissing steam-manifold stands a **broad-shouldered Boiler-Cr
 Voss spots Pako and Nia descending the stairs, gives a tiny, almost imperceptible **flick of two fingers** toward the enforcer—*play it cool*—and calls out loudly enough for the man to hear:
 
 "There you are, courier. Thought you'd bring the receipt from Platform 7."
+
+> **Pako:** "Was I supposed to?"
+
+Voss doesn't miss a beat. She sighs dramatically behind her brass spectacles, shaking her head. "Unbelievable. Brann still hires kids who can't remember a paper slip."
+
+Before she can wave them toward the side-hatch, however, the **Boiler-Crown Guild Enforcer** shifts his heavy pneumatic sledge (`*clunk*`) and takes two slow steps closer, eyeing Nia's borrowed wrench, Pako's cracked goggles—and the jagged edge of the **Relay-Brand** peeking beneath Pako's fingerless glove.
+
+"Hold on, Mason," the enforcer rumbles, blocking the direct line to the hatch. "Platform 7 couriers don't usually carry an unlicensed Brand—or bring backup to a receipt drop. Name and Guild-tag, kid."
+
+Beside Pako, Nia's fingers tighten quietly around the handle of her pipe-wrench, waiting on Pako's lead.
