@@ -6,11 +6,12 @@
 - **Cycle / Shift:** Furnace-Cycle 412 — Late-Shift (approx. 11:15 PM)
 - **Current Location:** Tunnel 7-B, Mile 7 (approaching the Cold Sidings)
 - **Ambient Temperature & Atmosphere:** Cold enough to see breath; frost feathering on the rails. Pitch black beyond Pako's kerosene lantern beam.
-- **Immediate Threat Level:** High (whatever is scraping down Tunnel 7-B just sped up)
+- **Immediate Threat Level:** Combat / Immediate (Hollow with a rail-hook lunging at Pako)
 
 ## Active Characters Present
-- **Pako Mellorama** (Player Character, standing at the ajar service door)
-- **Nia Vance** (17-year-old stranded Lantern-Runner, suffering from Frostbite-Shock inside the alcove)
+- **Pako Mellorama** (Player Character, standing on the track/platform at Mile 7)
+- **Nia Vance** (17-year-old Lantern-Runner, watching from just inside the ajar service door)
+- **Hollow Rail-Worker** (wearing a faded white-chalk armband, wielding a heavy iron rail-hook)
 
 ## Physical, Thermal & Emotional State (Pako)
 - **Physical Condition:** Healthy, alert.

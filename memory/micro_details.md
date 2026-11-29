@@ -24,3 +24,4 @@
 - **Nia Vance's Condition:** Shallow gash above her left eyebrow; icy-blue Frostbite-Shock veins on her left wrist; broken flint-striker; frosted *Anchor-Seal* around her neck.
 - **Nia Vance's Warning:** *"Shut that lantern down, idiot! It's right behind—"* and *"Get in here or help me move that handcar—now!"*
 - **Approaching Threat (Mile 7):** Per Nia, a **Hollow** dragging a rail-hook is charging up Tunnel 7-B toward their light.
+- **Mile 7 Hollow Details:** Wearing tattered Boiler-Crown rail-worker gear and a **faded white-chalk armband** on its left arm; wielding a heavy, jagged iron **rail-hook**; silent, frost-crusted face with no breath mist.

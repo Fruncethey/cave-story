@@ -84,3 +84,13 @@ The girl's eyes snap back to Pako's coat, his goggles, and the *Spark-Rat* behin
 Nia's eyes dart down the pitch-black tunnel, where the *clatter-scrape* of iron on frost is now close enough to vibrate through the soles of their boots.
 
 "Kill the light and get inside—*now!*" she snaps, grabbing the edge of the heavy iron door with her frost-numbed hand, ready to slam it. "Unless you've got enough heat left to fight a **Hollow** dragging a rail-hook!"
+
+> **Pako:** "A Hollow? That's bad news. Although I think I got some heat in me just in case it wants to come by!"
+
+Nia stares at him for half a second, her grey eyes widening as she spots the fingerless glove on his right hand. "Wait—you're a *Stoker*?" She doesn't slam the door, though she ducks back just behind the iron frame, her frost-stiffened fingers tightening around the **Anchor-Seal** at her throat.
+
+A heartbeat later, the scraping bursts into the outer edge of Pako's kerosene lantern light.
+
+It used to be a **Boiler-Crown rail-worker**. Now its coat is stiff with rime, its sunken face crusted in pale frost, and no mist leaves its parted lips. Tied around its left sleeve is a **faded white-chalk armband**. In its rigid right hand, it drags a **heavy, jagged iron rail-hook** that throws tiny orange sparks off the frozen ties.
+
+The moment its milky, heat-starved eyes lock onto Pako's lantern, a dry wheeze rattles from its chest like wind through a cracked pipe—and it **lunges**, swinging the heavy rail-hook in a brutal, whistling arc straight toward Pako!
