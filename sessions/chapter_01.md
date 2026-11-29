@@ -259,3 +259,11 @@ By **11:48 PM**—twelve minutes left before the midnight bell—they're closing
 Only this time, there's **no blue-flame glow** blooming ahead in the dark. The junction is pitch black beyond the reach of Pako's own kerosene lantern, which is now down to roughly a **quarter-tank**.
 
 Nia leans forward over the rattle of the wheels, raising her voice just enough to carry over the rails: *"Pako—their brazier's out! Either they bailed, or they're sitting in the dark. Do we coast through with the lantern shuttered, or stop to grab my spare kerosene off my skiff?"*
+
+> **Pako:** "Cmon. Do you really need that kerosene that bad? You gonna die or something?"
+
+Nia snorts, though she keeps her eyes pinned on the pitch-black junction rushing closer.
+
+"Me? No—*you're* the one running on a quarter-tank, genius! If your lantern sputters out before Ash-Market, I'm not pushing your skiff in the dark!"
+
+Twenty yards to the Mile 9 switch. "Seriously though—call it! Shutter and coast straight through, or hit the brake?"
