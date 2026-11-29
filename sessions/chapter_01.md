@@ -151,3 +151,11 @@ Pako eases off the speeder's crank as the scene comes into view:
 - Crouched beside the frozen lever are **two figures in heavy oilskin coats**, their backs half-turned as they argue in low voices over a map lit by a portable **blue-flame brazier**. Around both of their left sleeves are **white-chalk armbands**.
 
 They haven't noticed the *Spark-Rat* yet—though the lantern's amber beam is only a few yards shy of touching their boots. Behind Pako, Nia's breath catches, her fingers tightening on the back of his coat.
+
+> **Pako:** "Hey Nia. I was told to avoid those white armband guys. I'm also supposed to turn that lever with the white armband guys around it. Any ideas?"
+
+Nia ducks low behind Pako's shoulder, keeping her voice barely above a breath.
+
+"White-chalk armbands... that's **Salt-Watch**," she whispers, eyes narrowing at the two figures by the brazier. "Cold Sidings claim-jumpers. If they spot your canister—or figure out you're running a job past the gate—they won't just wave us through."
+
+She glances from Nia's broken skiff on the left to the ice-crusted switch-lever ahead. "Two ways to play it. One: shutter your lantern, grab the **spare kerosene canister** off my wrecked skiff, and toss something noisy down the `VENT SHAFT 4` tunnel to pull them off the lever. Two: if you've got another blast in that Brand of yours, we hit them hard and fast, melt the ice off the switch, and roll straight through. Your call, Runner."

@@ -29,3 +29,4 @@
 - **Dented Brass Tag (`SECTOR 4-C`):** Dropped from the neutralized Hollow's coat pocket and **left behind in the frost at Mile 7**.
 - **Nia's Broken Skiff (Mile 9):** Tilted off the left rail-bed with a sheared right axle bearing; has an intact **spare kerosene canister** strapped to its rear rack.
 - **Nia's Stranding:** Nia's skiff threw a bearing two miles further down Tunnel 7-B (around Mile 9), and her flint-striker snapped. She introduced herself as "Nia" and called Pako "grease-face."
+- **Salt-Watch (White-Chalk Armbands):** Per Nia, the white-chalk armband group are Cold Sidings claim-jumpers/scavengers working for whoever sealed off the lower shafts.
