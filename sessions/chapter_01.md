@@ -94,3 +94,11 @@ A heartbeat later, the scraping bursts into the outer edge of Pako's kerosene la
 It used to be a **Boiler-Crown rail-worker**. Now its coat is stiff with rime, its sunken face crusted in pale frost, and no mist leaves its parted lips. Tied around its left sleeve is a **faded white-chalk armband**. In its rigid right hand, it drags a **heavy, jagged iron rail-hook** that throws tiny orange sparks off the frozen ties.
 
 The moment its milky, heat-starved eyes lock onto Pako's lantern, a dry wheeze rattles from its chest like wind through a cracked pipe—and it **lunges**, swinging the heavy rail-hook in a brutal, whistling arc straight toward Pako!
+
+> **Pako:** *dodges out of the way* "Ah....... so who do we have here. I think I got some power stored up here..."
+
+Pako ducks cleanly beneath the whistling iron arc. The heavy rail-hook **slams into the brick tunnel wall** inches from the service door, shattering frozen mortar and sending a spray of brick-chips across the tracks.
+
+For a split second, the jagged hook **wedges deep into the masonry**, stalling the Hollow's momentum as its stiff shoulders jerk to yank it free. In the amber lantern light, the **faded white-chalk armband** stands out starkly against its rime-crusted sleeve—and a faint, rhythmic *hum* from the three-ringed canister on Pako's gear seems to answer the heat-starved thing's presence.
+
+From the crack of the doorway, Nia breathes out sharply: *"Its hook's stuck—hit it before it rips free!"*
