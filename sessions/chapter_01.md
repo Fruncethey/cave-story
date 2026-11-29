@@ -116,3 +116,11 @@ The heavy impact shoves the derailed handcar a couple of feet sideways—still p
 Behind him, Nia pushes the iron door open, staring wide-eyed at the fading ember-glow along Pako's forearm.
 
 "Whoa... okay," she breathes, hugging her arms as a violent shiver runs through her; the icy-blue veins on her left wrist pulse faintly in the dim light. "Remind me never to get on your bad side. That blast was loud enough to wake half the Cold Sidings. If we're moving—we need to move *now*."
+
+> **Pako:** "Hm? So you're coming with me then? Ok. Bum."
+
+Nia's eyebrows shoot up, a flash of indignation cutting straight through her shivering.
+
+"Bum?!" she shoots back, rubbing her frost-veined left wrist against her slicker. "Look who's talking, grease-face—my skiff threw a bearing two miles back and my striker snapped in half!"
+
+She steps closer to the edge of Pako's warm lantern light, squinting at the tilted handcar still half-blocking the track. "I'm **Nia**, by the way. And yeah—unless you're planning to leave me to freeze in a brick closet, I can help you shove that wreck clear. Where are you headed anyway? Past the border-gate?"
