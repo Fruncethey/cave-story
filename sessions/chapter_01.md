@@ -333,3 +333,13 @@ They slide onto two warm iron stools at the counter. In the steady heat rising f
 Then she turns to Pako, lowering her voice over the hiss of the cauldron.
 
 "Hey... thanks for actually stopping at Mile 7. Most Runners would've rolled straight past a brick closet." She taps a fingernail lightly against the counter, her grey eyes steady on his. "Also... I saw that Cinder-Mason woman at Mile 14 freeze when she looked at your wrist. Who was she? And why'd she call you *Mellorama* like it meant something?"
+
+> **Pako:** "Oh. Just my last name. She knew something about my momma. That's all."
+
+Nia studies Pako for a quiet beat, reading the closed-off edge in his shoulders, then nods once and lets it drop. "Got it. Family stuff."
+
+Just then, the apron-clad stall-keeper slides two steaming clay bowls of thick, spiced **furnace-stew** and two slabs of crusty root-bread across the counter. *"Twenty chits for the pair, Runner,"* he calls over the bubbling cauldron.
+
+Nia wraps both hands around her warm bowl, letting the steam curl past the shallow gash above her brow.
+
+"Well," she says quietly, looking down into the stew with a small, genuine smile, "whatever you're chasing tomorrow shift... if you need someone to throw a switch-lever or punch your hands again, you know where to find me. Though next time, I'm bringing my own wrench."

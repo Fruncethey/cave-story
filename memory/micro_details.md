@@ -44,3 +44,5 @@
 - **Spark-Rat Parked:** Chained securely to the iron bollard at Ash-Market, Platform 7 (*The Cinder-Spur*).
 - **Pako's Chits:** **300 brass chits** total in pocket after collecting the second half from Old Brann.
 - **Nia's Recovery:** Icy-blue Frostbite-Shock veins on Nia's left wrist are fading in the warmth of *The Red Grate*.
+- **The Red Grate Tab:** Two bowls of furnace-stew and root-bread cost **20 brass chits** total.
+- **Nia's Offer:** Nia respected Pako's boundary about his mother and offered to back him up tomorrow shift (*"if you need someone to throw a switch-lever or punch your hands again, you know where to find me"*).
