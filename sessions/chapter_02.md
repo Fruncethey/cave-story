@@ -75,3 +75,11 @@ The Guild Enforcer's eyes go wide behind his soot-smudged visor as his weapon re
 At that exact second, **Kaelen Voss's** brass Iron Seal on the floor grate flares with a dull, resonant pulse (`*THOOM*`), pinning the Enforcer's iron-shod boots flat to the grate so he can't leap back.
 
 "Don't kill him, kid!" Voss snaps, wrenching the side-hatch handle open behind her. "Drop him and get through the hatch before the upper watch hears!"
+
+> **Pako:** "What? No killing? Drop him? Who do you take me for, a half effort fighter?"
+
+Voss locks eyes with Pako through her brass spectacles, her voice cutting straight through the roar of the boilers.
+
+"If you kill a Boiler-Crown Enforcer on an Ash-Market grate, they'll weld every stair shut and hunt you—and your partner—with ten Stoker squads before noon! You want to find your mother? Then don't paint a Guild murder-warrant on your back over one guard!"
+
+At that exact moment, the pinned Enforcer's free hand darts toward a **brass alarm-whistle** clipped to his collar. Nia spots it instantly: *"Pako—the whistle! Stop him!"*
