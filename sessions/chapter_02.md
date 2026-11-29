@@ -127,3 +127,15 @@ For a beat, the only sound in the vault is the soft *hum* of the pale-blue-and-g
 Nia looks from the shard to Pako, stunned. *"Wait... so she's still down there?"*
 
 "If the Core-Cinder's still burning, she's alive," Voss says, resting one gloved hand beside the unsealed canister. "And this shard you brought me? It's the **ignition-key** to crack Sector 4-C open again—from the **Deep Stacks** side."
+
+> **Pako:** "So.... what you're saying is, I'll be able to see my mom again if we use this 'ignition key'"
+
+Voss doesn't sugarcoat it. Her grey-flecked brows draw together, her voice steady and serious across the iron table.
+
+"I'm saying it's the only real shot we've had in three years, Pako. The **Deep Stacks** are sweltering, unstable, and crawling with Boiler-Crown mining crews—and once that Enforcer outside wakes up, the Guild will lock down the upper lifts."
+
+She taps the copper cradle holding the **pale-blue-and-gold Live-Cinder shard**. "We take the hidden service-lift down through the Stacks before the alarm spreads, slot this shard into the **back-side lock of Sector 4-C**, and crack that blast-door open."
+
+Beside Pako, Nia steps a half-pace closer, resting her borrowed pipe-wrench against her shoulder. "Hey. Remember what we said last night—*partners*. Wherever you're going, I'm coming."
+
+Voss looks at Pako, waiting. "So what's your call, Mellorama? Are you coming down into the Deep Stacks with me?"
