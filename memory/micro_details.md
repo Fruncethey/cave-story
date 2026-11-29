@@ -26,5 +26,6 @@
 - **Approaching Threat (Mile 7):** Per Nia, a **Hollow** dragging a rail-hook is charging up Tunnel 7-B toward their light.
 - **Mile 7 Hollow Details:** Wearing tattered Boiler-Crown rail-worker gear and a **faded white-chalk armband** on its left arm; wielding a heavy, jagged iron **rail-hook**; silent, frost-crusted face with no breath mist.
 - **Pako's Lantern Fuel:** Dropped from half-full (~50%) to **~1/3 full** after igniting his *Relay-Brand* at Mile 7.
-- **Dented Brass Tag (`SECTOR 4-C`):** Dropped from the neutralized Hollow's coat pocket onto the frosted ballast near Pako's boots.
+- **Dented Brass Tag (`SECTOR 4-C`):** Dropped from the neutralized Hollow's coat pocket and **left behind in the frost at Mile 7**.
+- **Nia's Broken Skiff (Mile 9):** Tilted off the left rail-bed with a sheared right axle bearing; has an intact **spare kerosene canister** strapped to its rear rack.
 - **Nia's Stranding:** Nia's skiff threw a bearing two miles further down Tunnel 7-B (around Mile 9), and her flint-striker snapped. She introduced herself as "Nia" and called Pako "grease-face."

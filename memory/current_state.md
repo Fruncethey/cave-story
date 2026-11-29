@@ -3,20 +3,21 @@
 *Last Updated: Chapter 1, Scene 1 — Start*
 
 ## Temporal & Environmental State
-- **Cycle / Shift:** Furnace-Cycle 412 — Late-Shift (approx. 11:15 PM)
-- **Current Location:** Tunnel 7-B, Mile 7 (approaching the Cold Sidings)
-- **Ambient Temperature & Atmosphere:** Cold enough to see breath; frost feathering on the rails. Pitch black beyond Pako's kerosene lantern beam.
-- **Immediate Threat Level:** Low (Hollow neutralized, though the explosion echoed down Tunnel 7-B)
+- **Cycle / Shift:** Furnace-Cycle 412 — Late-Shift (approx. 11:25 PM; 35 minutes to midnight)
+- **Current Location:** Tunnel 7-B, approaching Mile 9 Junction
+- **Ambient Temperature & Atmosphere:** Freezing; frost-covered rails, pitch black beyond Pako's lantern beam except for a distant blue-flame glow ahead.
+- **Immediate Threat Level:** High (two figures wearing **white-chalk armbands** crouched beside the frozen Mile 9 switch-lever)
 
 ## Active Characters Present
-- **Pako Mellorama** (Player Character, at Mile 7)
-- **Nia Vance** (17-year-old Lantern-Runner, stepping out of the service alcove, shivering in early-to-mid Frostbite-Shock)
+- **Pako Mellorama** (Player Character, riding the *Spark-Rat*)
+- **Nia Vance** (17-year-old Lantern-Runner, riding behind Pako on the *Spark-Rat*)
+- **Two Unknown Figures** (wearing **white-chalk armbands**, arguing over a map beside a blue-flame brazier at the Mile 9 switch-lever)
 
 ## Physical, Thermal & Emotional State (Pako)
-- **Physical Condition:** Healthy, adrenaline-charged; right forearm warm from the *Relay-Brand* discharge.
-- **Body Heat / Frostbite-Shock:** Warm / Baseline (kerosene fueled the Brand, sparing his body heat).
-- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern now **~1/3 full** (spent fuel igniting the Brand); *Relay-Brand* cooling down; goggles' left lens has a hairline crack.
-- **Emotional State / Immediate Goal:** Hollow down; needs to clear the track/decide what to do with Nia and the dropped brass tag before midnight.
+- **Physical Condition:** Healthy, alert.
+- **Body Heat / Frostbite-Shock:** Warm / Baseline.
+- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **~1/3 full** (lit); *Relay-Brand* dormant; goggles' left lens has a hairline crack.
+- **Emotional State / Immediate Goal:** Reach Mile-Marker 14 via the right-hand track, which requires dealing with the frozen switch-lever—and the two white-chalk figures beside it.
 
 ## Carried Inventory (Narrative)
 - Mother's braided copper-and-soot-glass bracelet (left wrist — warm)
@@ -28,4 +29,4 @@
 - Copper-pipe coat (sleeves rolled up)
 
 ## Immediate Next Beat
-- Pako decides how to respond to Nia, whether to inspect the Hollow / dented brass tag (`SECTOR 4-C`), and how to get past the derailed handcar toward Mile-Marker 14.
+- Pako spots the blue-flame brazier, the two white-chalk figures, and Nia's broken skiff at Mile 9 before they spot his lantern—how does he approach?

@@ -19,3 +19,13 @@
 - **Region:** Tunnel 7-B (Left Wall, Mile 7)
 - **Layout & Features:** Cramped brick maintenance closet behind a heavy iron door. Contains a dead, rusted fuse-box, coiled copper wire, and a frosted concrete floor.
 - **Atmosphere & Hazards:** Freezing cold; no active heater or light.
+
+## Tunnel 7-B, Mile 9 Junction
+- **Region:** Tunnel 7-B (Two miles past Mile 7)
+- **Layout & Features:** Track splits into two branches:
+  - *Right Branch:* Main spur toward the Cold Sidings border-gate and Mile-Marker 14.
+  - *Left Branch:* Sagging maintenance siding marked `CLOSED — VENT SHAFT 4`.
+- **Key Objects:**
+  - **Frozen Switch-Lever:** Locked toward the left (`CLOSED`) branch, crusted in thick ice.
+  - **Nia's Abandoned Skiff:** Tilted off the left rail-bed with a sheared right axle bearing; an intact **spare kerosene canister** is strapped to its rear rack.
+- **Atmosphere & Hazards:** Freezing; two figures wearing **white-chalk armbands** are currently crouched beside a portable blue-flame brazier next to the switch-lever.

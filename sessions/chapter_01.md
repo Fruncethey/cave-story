@@ -132,3 +132,22 @@ Nia blinks, letting out a short, disbelief-filled cloud of frost. "Mile 14? Out 
 Her grey eyes flick briefly toward the humming three-ringed canister strapped to Pako's gear—then drop to the **dented `SECTOR 4-C` brass tag** glinting in the frost near his boot.
 
 "Hey—that Hollow dropped something," she says, nodding toward the tag before bracing both hands against the rusted frame of the derailed handcar. "Grab it if you want it, then help me tip this wreck off the rail before whatever else heard that boom comes looking."
+
+---
+
+## Scene 3: Mile 9 Junction
+
+> **Pako:** "Ok." *walks forward and pushes the blockage out of the way* "Ok. Let's go."
+
+With Pako putting his shoulder into the rusted frame and Nia heaving beside him, the derailed handcar screeches off the iron rail and tips into the gravel ballast—leaving the **dented `SECTOR 4-C` brass tag** behind in the frost beside the fallen Hollow.
+
+Nia climbs onto the back of the *Spark-Rat*, keeping close enough to Pako's belt lantern that the violent shivering in her shoulders slowly eases. The *Spark-Rat* rolls forward, wheels humming faster as they pick up speed down **Tunnel 7-B**.
+
+Two miles later, around **11:25 PM**, a faint **blue-flame glow** blooms ahead in the darkness—just before the **Mile 9 Junction**.
+
+Pako eases off the speeder's crank as the scene comes into view:
+- Off to the left of the rail-bed sits **Nia's abandoned skiff**, tilted on a sheared right axle—with a **small, intact spare kerosene canister** still strapped to its rear rack.
+- Ahead, the single track splits. The **frozen iron switch-lever** is locked toward the left siding (`CLOSED — VENT SHAFT 4`), crusted in thick white ice. To reach Mile-Marker 14, the switch has to be thrown to the right.
+- Crouched beside the frozen lever are **two figures in heavy oilskin coats**, their backs half-turned as they argue in low voices over a map lit by a portable **blue-flame brazier**. Around both of their left sleeves are **white-chalk armbands**.
+
+They haven't noticed the *Spark-Rat* yet—though the lantern's amber beam is only a few yards shy of touching their boots. Behind Pako, Nia's breath catches, her fingers tightening on the back of his coat.
