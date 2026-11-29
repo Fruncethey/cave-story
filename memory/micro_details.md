@@ -39,3 +39,4 @@
 - **Mile 9 Return:** Salt-Watchmen had retreated down the `CLOSED — VENT SHAFT 4` siding. Pako and Nia retrieved the **intact spare kerosene canister** from Nia's broken skiff.
 - **Return to Platform 7:** Arrived at **11:58 PM** (2 minutes before midnight). Old Brann placed the second **150 brass chits** on the counter.
 - **Nia Vance's Background:** Old Brann recognized her surname ("Vance") and noted she used to run the **West Concourse**. He slid a **brass-stamped boiler-hostel voucher** onto the counter for her.
+- **Old Brann's Slip:** When Pako admitted forgetting to ring the bell, Brann warned: *"Keep your mouth shut about it around the Guilds. That goes double if she said a word to you."* (Confirming Brann knows Kaelen Voss is at Mile-Marker 14.)

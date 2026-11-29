@@ -293,3 +293,15 @@ Old Brann's brass jaw clicks (`*tck*`) as he sizes Nia up—clocking the frosted
 "Hmph. Vance, isn't it?" Brann rumbles, sliding a small **brass-stamped boiler-hostel voucher** onto the counter beside Pako's second pouch of 150 chits. "Thought you ran the West Concourse. Get yourself beside a real furnace before those blue veins reach your elbow."
 
 Then Brann's weathered eyes shift back to Pako, lingering for a beat. "Your chits are on the counter, Mellorama. You dropped it in the chute, rang the bell twice, and got clear—right?"
+
+> **Pako:** "Ah shit. Forgot to ring the bell. Oh well they knew they got the delivery so all's good."
+
+Brann's riveted brass jaw clicks twice (`*tck—tck*`). He stares at Pako for a long, quiet second, then lets out a dry, gravelly sigh—leaving the second pouch of chits right where it is.
+
+"Forgot to ring the bell," Brann mutters, shaking his head. "Kid, if you saw whoever opened that door... keep your mouth shut about it around the Guilds. You hear me? That goes double if *she* said a word to you."
+
+Right on cue, the great iron bells of **Ash-Market** begin tolling **midnight**—twelve deep, resonant booms rolling through the vaulted stone concourse overhead (`*BONG... BONG...*`).
+
+Nia picks up the brass-stamped hostel voucher from the counter, turning it over in her fingers before glancing back at Pako.
+
+"Well, I'm taking the old man's advice before my fingers fall off," she says, nodding toward the warm, lantern-lit stairs leading up into Ash-Market's main concourse. "Hey, spark-boy—you heading straight to your bunk, or are we grabbing a hot meal before you disappear?"
