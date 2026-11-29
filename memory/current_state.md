@@ -16,11 +16,11 @@
 - **Physical Condition:** Healthy, ready for a hot meal.
 - **Body Heat / Frostbite-Shock:** Warm / Baseline.
 - **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **~1/4 full** (lit/low) + **1 full spare kerosene canister**; *Relay-Brand* dormant; *Spark-Rat*'s front cowling has a rivet dent (parked at Platform 7); goggles' left lens has a hairline crack.
-- **Emotional State / Immediate Goal:** Relaxing after the job; Nia just asked who the Cinder-Mason woman at Mile 14 was and why she reacted to "Mellorama."
+- **Emotional State / Immediate Goal:** Paid the tab; Nia just set tomorrow's meetup (**Morning bell — Platform 7**) before heading to the Boiler-Hostel. Ready to rest up before meeting **Kaelen Voss** at the **Old Boiler-Gate**.
 
 ## Carried Inventory (Narrative)
 - Mother's braided copper-and-soot-glass bracelet (left wrist)
-- **300 Brass Chits** (full triple pay from Old Brann)
+- **280 Brass Chits** (paid 20 chits for stew at *The Red Grate*)
 - Pressurized kerosene lantern (**~1/4 full**)
 - **Spare Kerosene Canister** (intact, full — from Nia's skiff)
 - Modified rail-wrench (slung at hip)
@@ -28,4 +28,4 @@
 - Copper-pipe coat (sleeves rolled up)
 
 ## Immediate Next Beat
-- Pako decides how much (if anything) to tell Nia about **Kaelen Voss**, his mother **Mira Mellorama**, and **Sector 4-C**—and orders food.
+- Pako decides whether to head to his bunk for the night (advancing to **Morning Bell — Cycle 413**) or do anything else in Ash-Market before turning in.

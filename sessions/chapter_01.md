@@ -367,3 +367,11 @@ Nia nearly chokes on her root-bread, glaring sideways at Pako while hiding a gri
 "Still calling it a date, huh?! Fine—you want hobbies?" She counts them off on her fingers: "Tinkering with busted rail-bearings so they don't snap at Mile 9. Skipping stones across the flooded sump-tanks in the West Concourse. And apparently... punching reckless Stokers in the hand so they can blow up frozen switches."
 
 She sets her empty clay bowl down and nudges Pako's shoulder lightly. "There. Happy? Now pay the man before he charges us extra for hogging his best grate—and tell me where we're meeting tomorrow shift."
+
+> **Pako:** "Gosh." *pays the man* "Are you even interested in me?" *smirks*
+
+The stall-keeper scoops up the **twenty brass chits** with a satisfied grunt and turns back to his bubbling cauldron.
+
+Nia stares at Pako's smirk for two full seconds, her ears turning unmistakably red despite the concourse steam. She stands up, grabs her tattered slicker collar, and pulls it up half over her chin—though she can't quite hide the grin underneath.
+
+"You're insufferable, you know that?" She pokes him lightly in the chest with two fingers, then starts backing away toward the **Boiler-Hostel** stairs down the concourse, holding up Brann's brass voucher. "Ask me again after you survive whatever's waiting at the **Old Boiler-Gate** tomorrow shift, Mellorama! **Morning bell—Platform 7.** Don't oversleep!"
