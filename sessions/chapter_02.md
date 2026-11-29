@@ -43,3 +43,13 @@ Before she can wave them toward the side-hatch, however, the **Boiler-Crown Guil
 "Hold on, Mason," the enforcer rumbles, blocking the direct line to the hatch. "Platform 7 couriers don't usually carry an unlicensed Brand—or bring backup to a receipt drop. Name and Guild-tag, kid."
 
 Beside Pako, Nia's fingers tighten quietly around the handle of her pipe-wrench, waiting on Pako's lead.
+
+> **Pako:** "Guild tag? Uh.............." *fumbles through his belt* "ohhhhhh I left it back on the ...........toilet! Yes the toilet. So uh....yeah."
+
+For one long, dead-silent second, only the *thrum-hiss* of the overhead boilers fills the sub-level. Beside Pako, Nia presses her lips together so hard her shoulders shake, staring straight down at the floor grate.
+
+The Guild Enforcer's brow lowers into an unimpressed slab of iron. "The... *toilet*."
+
+His thumb clicks the air-valve on his pneumatic sledge (`*hiss*`). "Cute, kid. Turn around, hands where I can see 'em, and walk back up those stairs. The Boiler-Crown Inspector can ask you where you got that unlicensed Brand."
+
+Behind him, **Kaelen Voss** subtly shifts her stance—one gloved hand slipping inside her soot-black coat toward an **Iron Seal** at her belt—murmuring just loud enough for Pako and Nia to hear: *"Easy. Don't swing unless he swings first."*

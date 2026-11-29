@@ -53,3 +53,4 @@
 - **Cycle 413 Morning Details:** Nia's Frostbite-Shock veins are gone; she has a strip of cloth tape over the gash above her left eyebrow, her *Anchor-Seal* is clear of frost, and she brought a **borrowed iron pipe-wrench**. Old Brann's dispatch booth at Platform 7 is bolted shut at Morning Bell.
 - **Old Boiler-Gate Cover:** Kaelen Voss is being watched by a **Boiler-Crown Guild Enforcer** (copper-plated shoulder-guards, pneumatic sledge). She gave Pako a subtle two-finger *play-it-cool* flick and said: *"There you are, courier. Thought you'd bring the receipt from Platform 7."*
 - **Guild Enforcer's Challenge:** Spotted the edge of Pako's *Relay-Brand* and demanded: *"Name and Guild-tag, kid."*
+- **Pako's "Toilet" Excuse:** Told the Guild Enforcer he left his Guild-tag on the toilet; Enforcer primed his pneumatic sledge (`*hiss*`) and ordered Pako back up the stairs to see the Boiler-Crown Inspector.
