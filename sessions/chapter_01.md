@@ -1,7 +1,32 @@
-# Chapter 1 — Descent
+# Chapter 1 — The Cinder-Spur
 
-*Narrative log of Chapter 1. Every scene played is preserved here.*
+## Scene 1: Platform 7
+
+The great iron bells of **Ash-Market** tolled the eleventh hour, their low brass vibration rattling the soot off the vaulted concourse arches overhead. Down below on **Platform 7**—known to the rail-rats and couriers as *The Cinder-Spur*—the air smelled of hot machine oil, damp tunnel stone, and roasted chestnuts drifting down from the upper walkways.
+
+**Pako Mellorama** leaned his shoulder against a riveted iron pillar, one boot resting on the chain holding his stripped-down rail-skiff, the *Spark-Rat*. At sixteen, he had the lean, wiry muscle of someone who spent half his life cranking manual rail-switches and the other half outrunning things that shouldn't be in the dark. His brass-rimmed goggles sat pushed up into his medium-length dark hair, the hairline crack in the left lens catching the amber swing of a hanging kerosene lantern.
+
+His right hand was tucked halfway into the pocket of his patched copper-pipe coat, fingerless glove hiding—mostly—the jagged, circuit-like **Relay-Brand** scarred across the back of his knuckles and up his forearm. On his left wrist, the small braided copper-and-soot-glass bracelet his mother left behind sat cool against his skin.
+
+*Hiss—clack.*
+
+A pneumatic tube spat a brass capsule into **Old Brann's** dispatch booth ten feet away. Through the grime-streaked grille, Brann's broad shoulders hunched as he popped the capsule open, read a slip of paper, and froze.
+
+The old dispatcher's riveted brass jaw gave a sharp little click (`*tck*`) as he slid the grille open and leaned out, smelling strongly of coal-tar and peppermint oil.
+
+"Mellorama," Brann rasped, his voice like grinding gravel through a tin speaker. He tapped a grease-stained pocket watch against his palm—his tell whenever a job was trouble. "Your skiff's got grease on the axles, yeah? How fast can you clear Tunnel 7-B?"
+
+"Depends," Pako said, pushing off the pillar. "Am I hauling turnips, or am I outrunning Guild inspectors?"
+
+Brann didn't smile. Instead, he reached beneath the counter and slid a **heavy, riveted tin courier canister** through the slot. It wasn't marked with a Boiler-Crown Guild stamp. Instead, its cap was sealed with dark wax pressed with **three interlocking rings**.
+
+And the moment it hit the counter, a faint, steady *hum* vibrated through the brass grille.
+
+On Pako's left wrist, the **soot-glass beads of his mother's bracelet suddenly grew warm**.
+
+"Mile-Marker 14," Brann muttered, keeping his eyes fixed on Pako's goggles rather than his right hand. "Out past the Cold Sidings border-gate. Abandoned relay shack—green lantern hanging crooked on the hinge. Drop it in the chute, ring the bell twice, and *don't* stick around to see who opens it. Triple pay. Half now, half when your boots hit my platform again before midnight."
+
+From the mouth of **Tunnel 7-B**, a cold draft rolled across the platform—carrying the faint, metallic tang of frost and distant, dead rails.
 
 ---
-
-*(Awaiting Scene 1...)*
+*End of opening beat — awaiting Pako's response.*

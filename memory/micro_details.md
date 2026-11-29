@@ -1,15 +1,18 @@
 # Micro-Details Ledger
 
-> **Purpose:** Small details make a world feel real—and are the easiest things for long-term memory to lose. Every minor detail introduced in play (a specific scar, an NPC's nervous habit, a frequency number, an item dropped in a specific corner, a half-heard phrase) goes here.
-
 ## Codes, Frequencies & Numbers
-- *(None recorded yet)*
+- **Tunnel 7-B:** Maintenance spur leading from Ash-Market Platform 7 toward the outer Cold Sidings.
+- **M.M.:** Tiny scratched initials on the copper clasp of Pako's mother's bracelet.
 
 ## Objects Left Behind / Environmental Changes
-- *(None recorded yet)*
+- **Pako's Rail-Skiff (*"Spark-Rat"*):** Chained to the iron bollard at the edge of Platform 7.
+- **Sealed Tin Canister (Old Brann's Job):** Riveted brass-and-tin courier tube stamped with an unfamiliar three-ringed wax seal; faintly humming inside.
 
 ## Character Quirks, Scars & Sensory Details
-- *(None recorded yet)*
+- **Pako's Goggles:** Left lens has a hairline crack near the bottom edge.
+- **Pako's Lantern:** Half-full of kerosene at the start of Scene 1.
+- **Old Brann's Jaw:** Riveted brass prosthetic lower jaw that clicks softly (`*tck*`) before he speaks.
+- **Old Brann's Smell:** Coal-tar and peppermint oil.
 
 ## Promises, Lies & Exact Phrasing
-- *(None recorded yet)*
+- *(None spoken yet — Scene 1 just opened)*

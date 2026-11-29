@@ -1,25 +1,29 @@
 # Current State (Live Working Memory)
 
-*Last Updated: Setting Locked — The Soot-Veil (Pre-Scene 1)*
+*Last Updated: Chapter 1, Scene 1 — Start*
 
 ## Temporal & Environmental State
-- **Cycle / Shift:** Furnace-Cycle 412 — Mid-Shift
-- **Current Location:** *Awaiting Player Character Entry* (Boiler-Crown, Ash-Market, The Cold Sidings, or custom)
-- **Ambient Temperature & Atmosphere:** Pending scene start
-- **Immediate Threat Level:** Unknown
+- **Cycle / Shift:** Furnace-Cycle 412 — Late-Shift (Ash-Market bells just chimed the 11th hour)
+- **Current Location:** Ash-Market, Platform 7 (*The Cinder-Spur*), outside Old Brann's Dispatch Booth
+- **Ambient Temperature & Atmosphere:** Warm near the concourse vents, cool draft drifting out of Tunnel 7-B; amber lantern light, hiss of pneumatic tubes.
+- **Immediate Threat Level:** Low-to-Moderate (anomalous rush-job from Old Brann)
 
 ## Active Characters Present
-- **Player Character:** *Pending creation* (see [characters/player.md](../characters/player.md))
-- **NPCs Present:** None yet
+- **Pako Mellorama** (Player Character)
+- **Old Brann** (Rail-Dispatcher, inside the booth)
 
-## Physical, Thermal & Emotional State (Player)
-- **Physical Condition:** Healthy / Uninjured
-- **Body Heat / Frostbite-Shock:** Warm / Baseline
-- **Ember-Craft Fuel / Gear Integrity:** Pending character setup
-- **Emotional State / Immediate Goal:** Pending character setup
+## Physical, Thermal & Emotional State (Pako)
+- **Physical Condition:** Healthy, alert, slight grease smudge on cheekbone.
+- **Body Heat / Frostbite-Shock:** Warm / Baseline.
+- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern half-full; *Relay-Brand* dormant; goggles' left lens has a hairline crack.
+- **Emotional State / Immediate Goal:** Looking for a decent-paying courier run—when Old Brann slides an urgent, sealed tin canister across the counter.
 
 ## Carried Inventory (Narrative)
-- *Pending character setup*
+- Mother's braided copper-and-soot-glass bracelet (left wrist)
+- Pressurized kerosene lantern (half-full, clipped to belt)
+- Modified rail-wrench (friction-tape grip, slung at hip)
+- Brass-rimmed goggles (cracked left lens)
+- Copper-pipe coat (sleeves rolled up)
 
 ## Immediate Next Beat
-- Establish the Player Character's identity, their Cinder-Brand or Iron Seal concept, and their starting hook, then launch Scene 1.
+- Pako decides how to respond to Old Brann's suspiciously urgent rush-job toward **The Cold Sidings**—where his mother's bracelet suddenly begins to feel faintly warm.
