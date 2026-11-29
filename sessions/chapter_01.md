@@ -60,3 +60,9 @@ Then, just as the Mile 7 marker-plate flashes into the lantern's beam, the rails
 A rusted **maintenance handcar** lies derailed and tilted diagonally across the single track, one axle snapped clean, its glass lantern lying shattered in the ballast. In the thin layer of frost beside the wreck, **fresh bootprints** lead straight to a narrow iron **service door** set into the left tunnel wall. The door stands ajar by a few inches—and through the crack, a **faint, irregular blue spark** flickers.
 
 From somewhere further down the pitch-black tunnel ahead, a low, rhythmic *scraping* echoes softly along the iron rails.
+
+> **Pako:** "Huh.... wonder what that sound is.."
+
+Listening closely in the quiet after the *Spark-Rat*'s wheels stop spinning, the scraping down the tunnel isn't a train—it's slower, uneven: *drag... pause... drag*, heavy metal grinding across the frozen rail-ties, steadily growing louder.
+
+At the same time, from behind the ajar **service door** on the left, the blue spark gutters again—followed by a muffled, teeth-chattering voice: *"...come on, catch... damn striker..."* and the sharp *click-hiss* of a failing flint.
