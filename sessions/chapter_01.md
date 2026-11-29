@@ -283,3 +283,13 @@ Old Brann's iron shutter slides up with a *clank* before the *Spark-Rat* even fi
 "Two minutes to spare," Brann grunts—then his weathered eyes narrow as they land on Nia standing beside the skiff in her torn, frost-rimed slicker.
 
 "I hired one Runner, Mellorama. Who's the stray?"
+
+> **Pako:** "Hm? Oh some girl I found on her own. Her names Nia. She's pretty cool."
+
+Nia glances sideways at Pako, caught slightly off guard, a faint grin softening her frost-chapped face as she tucks her hands into her slicker pockets. "Yeah, well—don't get used to me throwing your switch-levers for free."
+
+Old Brann's brass jaw clicks (`*tck*`) as he sizes Nia up—clocking the frosted **Anchor-Seal** at her throat, the torn slicker, and the shallow gash above her brow.
+
+"Hmph. Vance, isn't it?" Brann rumbles, sliding a small **brass-stamped boiler-hostel voucher** onto the counter beside Pako's second pouch of 150 chits. "Thought you ran the West Concourse. Get yourself beside a real furnace before those blue veins reach your elbow."
+
+Then Brann's weathered eyes shift back to Pako, lingering for a beat. "Your chits are on the counter, Mellorama. You dropped it in the chute, rang the bell twice, and got clear—right?"
