@@ -375,3 +375,10 @@ The stall-keeper scoops up the **twenty brass chits** with a satisfied grunt and
 Nia stares at Pako's smirk for two full seconds, her ears turning unmistakably red despite the concourse steam. She stands up, grabs her tattered slicker collar, and pulls it up half over her chin—though she can't quite hide the grin underneath.
 
 "You're insufferable, you know that?" She pokes him lightly in the chest with two fingers, then starts backing away toward the **Boiler-Hostel** stairs down the concourse, holding up Brann's brass voucher. "Ask me again after you survive whatever's waiting at the **Old Boiler-Gate** tomorrow shift, Mellorama! **Morning bell—Platform 7.** Don't oversleep!"
+
+> **Pako:** "Yeah yeah yeah I won't be late. Bold of you to offer a second date already." *walks off*
+
+*"IT'S NOT A DATE, GREASE-FACE!"* Nia's indignant shout echoes halfway across the concourse before Pako disappears into the warm, pipe-lined alleys toward his bunk—his mother's bracelet resting cool and steady against his wrist as he finally catches some sleep.
+
+---
+*End of Chapter 1.*

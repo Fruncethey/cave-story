@@ -50,3 +50,4 @@
 - **Nia's Hobbies:** Tinkering with busted rail-bearings and **skipping stones across the flooded sump-tanks in the West Concourse**.
 - **Pako's Chits (Updated):** **280 brass chits** remaining after paying the 20-chit tab at *The Red Grate*.
 - **Tomorrow's Meetup with Nia:** **Morning bell at Platform 7** (*The Cinder-Spur*).
+- **Cycle 413 Morning Details:** Nia's Frostbite-Shock veins are gone; she has a strip of cloth tape over the gash above her left eyebrow, her *Anchor-Seal* is clear of frost, and she brought a **borrowed iron pipe-wrench**. Old Brann's dispatch booth at Platform 7 is bolted shut at Morning Bell.

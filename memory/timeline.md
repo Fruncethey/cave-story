@@ -20,3 +20,7 @@
 - **Cycle 412/413 Transition (12:00 AM Midnight):** Pako admits forgetting to ring the bell; Old Brann warns him to keep quiet around the Guilds *"if she said a word to you."* The midnight bells toll.
 - **Cycle 413, Early Night (~12:05 AM) — Scene 7:** Pako collects his full **300 brass chits**, chains the *Spark-Rat* at Platform 7, and heads up into Ash-Market's Grand Concourse with Nia to **The Red Grate** stew stall.
 - **Cycle 413, Early Night (~12:15 AM):** Over bowls of furnace-stew at *The Red Grate*, Pako and Nia officially agree to become Runner partners.
+- **Cycle 413, Early Night (~12:20 AM):** Pako pays the 20-chit tab, jokes about a second date, and walks off to his bunk. *(End of Chapter 1)*
+
+## Chapter 2
+- **Cycle 413, Morning Bell (6th Hour) — Scene 1:** Pako meets Nia at **Platform 7** (*The Cinder-Spur*). Recovered from Frostbite-Shock and carrying a borrowed pipe-wrench, she's ready to head with him to the **Old Boiler-Gate beneath Ash-Market** to meet **Kaelen Voss**.
