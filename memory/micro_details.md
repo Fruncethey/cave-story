@@ -34,3 +34,4 @@
 - **Spark-Rat Damage:** Fresh iron-rivet dent on the front cowling from a Salt-Watchman's pneumatic rivet-driver.
 - **Mile 9 Escape Details:** Left the spare kerosene canister on Nia's broken skiff behind at Mile 9; Nia's slicker hem got scuffed/torn during her running leap onto the *Spark-Rat*.
 - **Mile-Marker 14 Anomalies:** Green lantern on the shack hinge is **already lit**; the iron drop-chute is propped open with a wooden wedge; faint bootprints lead inside the shack.
+- **Mile-Marker 14 Delivery:** Pako dropped the three-ringed canister into the wedged-open chute **without ringing the bell twice**; his mother's bracelet cooled slightly once the canister left him.

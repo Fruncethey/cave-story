@@ -211,3 +211,13 @@ At **11:38 PM**—twenty-two minutes to midnight—the *Spark-Rat* coasts to a s
 A **green kerosene lantern** hangs crooked on the door hinge, just like Old Brann said. Except it's **already lit**, casting a sickly emerald glow across the frost. The **iron drop-chute** on the side wall is propped open with a wooden wedge, and faint **bootprints** in the frost lead straight around to the shack's front door.
 
 Nia hops off the back, breath misting white as she eyes the lit green lantern. "Uh... Pako? Thought you said this shack was supposed to be abandoned."
+
+> **Pako:** *drops the sealed canister into the chute* "Shh. Ok let's go."
+
+The three-ringed canister slides down the wedged-open iron chute with a sharp *clatter—thump*. Instantly, the warmth of Pako's mother's bracelet fades back to a faint, steady hum on his wrist.
+
+From inside the shack, a heavy iron latch snaps open (`*shk-clack*`).
+
+*"...No bell?"* a low, muffled voice calls from behind the door. *"Wait—who's out there? Did Brann send a kid?"*
+
+A tall silhouette shifts behind the frosted glass pane as the door handle begins to turn. Nia is already stepping back onto the *Spark-Rat*'s rear deck, whispering fast: *"Pako—someone's coming out! We rolling or what?!"*
