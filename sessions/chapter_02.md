@@ -83,3 +83,17 @@ Voss locks eyes with Pako through her brass spectacles, her voice cutting straig
 "If you kill a Boiler-Crown Enforcer on an Ash-Market grate, they'll weld every stair shut and hunt you—and your partner—with ten Stoker squads before noon! You want to find your mother? Then don't paint a Guild murder-warrant on your back over one guard!"
 
 At that exact moment, the pinned Enforcer's free hand darts toward a **brass alarm-whistle** clipped to his collar. Nia spots it instantly: *"Pako—the whistle! Stop him!"*
+
+> **Pako:** "Fine. Half quarter power should be sufficient." *blasts his face* "Problem solved."
+
+Pako snaps his right palm forward, venting just a tight, controlled fraction—barely an eighth—of the banked sledge energy straight into the Enforcer's visor.
+
+*CRACK-THOOM!*
+
+A sharp tangerine-gold shockwave dents the brass visor, snaps the Enforcer's head back, and **drops him out cold** onto the floor grate before his fingers can brush the alarm-whistle. The rest of the absorbed kinetic force still hums warmly beneath Pako's skin.
+
+Voss stoops to snatch her brass Iron Seal off the grate, then waves Pako and Nia through the open side-hatch. The moment they're inside, she hauls the heavy iron door shut and throws the interior deadbolt (`*CLANK*`), muffling the roar of the upper boilers down to a dull vibration.
+
+They stand in a narrow, amber-lit **stone-and-copper-pipe service corridor** descending beneath Ash-Market. Voss turns to Pako, adjusting her brass spectacles in the warm sconce light.
+
+"Alright, Mellorama. You've got your mother's grit—and then some. You wanted to know what happened in **Sector 4-C**? Walk with me, and keep your eyes open."

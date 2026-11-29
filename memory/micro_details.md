@@ -57,4 +57,5 @@
 - **Pako's Lantern Fuel (Updated):** Dropped to **near-empty** after igniting his *Relay-Brand* at the Old Boiler-Gate (still has the **full spare kerosene canister** from Mile 9).
 - **Kaelen Voss's Gear:** Slammed a glowing **brass Iron Seal** onto the floor grate behind the Guild Enforcer.
 - **Kaelen Voss's Iron Seal:** A brass seal that pins metal/iron-soled boots to floor grates with a crimson-amber pulse.
-- **Pako's *Relay-Brand* (Current):** Holding a **SUPERCHARGED** kinetic charge absorbed directly from the Guild Enforcer's pneumatic sledge.
+- **Pako's *Relay-Brand* (Current):** Holding **~7/8ths of the banked kinetic charge** from the Enforcer's pneumatic sledge (spent ~1/8th knocking him out).
+- **Boiler-Gate Enforcer:** Knocked unconscious outside the Old Boiler-Gate with a dented brass visor; hatch deadbolted behind him.

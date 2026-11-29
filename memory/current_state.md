@@ -4,21 +4,20 @@
 
 ## Temporal & Environmental State
 - **Cycle / Shift:** Furnace-Cycle 413 — Morning Shift
-- **Current Location:** Ash-Market Sub-Level — **The Old Boiler-Gate**
-- **Ambient Temperature & Atmosphere:** Hot, humid, loud (*thrum-hiss* of overhead boilers); amber pressure-lamp light, smell of scorched brass and coal-smoke.
-- **Immediate Threat Level:** Combat / Advantage Pako (Pako caught the pneumatic sledge and absorbed its energy; Voss's Iron Seal pinned the Enforcer's boots to the grate)
+- **Current Location:** Inside **The Old Boiler-Gate** — Cinder-Mason Service Corridor
+- **Ambient Temperature & Atmosphere:** Warm, quiet stone-and-copper-pipe corridor lit by amber wall-sconces; heavy hatch deadbolted behind them.
+- **Immediate Threat Level:** Low / Safe (Guild Enforcer knocked out cold outside)
 
 ## Active Characters Present
-- **Pako Mellorama** (Player Character, holding the stopped sledge—*Relay-Brand* **SUPERCHARGED**)
-- **Nia Vance** (17-year-old Runner partner, pipe-wrench ready)
-- **Kaelen Voss** (Cinder-Mason, maintaining her Iron Seal on the grate)
-- **Boiler-Crown Guild Enforcer** (eyes wide, boots pinned to the floor grate)
+- **Pako Mellorama** (Player Character)
+- **Nia Vance** (17-year-old Runner partner, carrying her borrowed iron pipe-wrench)
+- **Kaelen Voss** (Cinder-Mason, leading the way down the corridor)
 
 ## Physical, Thermal & Emotional State (Pako)
-- **Physical Condition:** Unhurt, adrenaline-charged; right arm humming intensely from the absorbed sledge impact.
+- **Physical Condition:** Unhurt, alert.
 - **Body Heat / Frostbite-Shock:** Warm / Baseline.
-- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **near-empty** + **1 full spare kerosene canister**; ***Relay-Brand* SUPERCHARGED** (banked compressed-air sledge impact—ready to discharge!); goggles' left lens has a hairline crack.
-- **Emotional State / Immediate Goal:** Enforcer is pinned and wide open; Voss told Pako not to kill him—just knock him out and get through the hatch!
+- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **near-empty** + **1 full spare kerosene canister**; ***Relay-Brand* CHARGED (~7/8ths of sledge kinetic energy remaining)**; goggles' left lens has a hairline crack.
+- **Emotional State / Immediate Goal:** Inside the Old Boiler-Gate with Nia and Kaelen Voss—about to learn the truth about **Sector 4-C** and **Mira Mellorama**.
 
 ## Carried Inventory (Narrative)
 - Mother's braided copper-and-soot-glass bracelet (left wrist)

@@ -49,3 +49,8 @@
 - **Region:** Sub-level directly beneath Ash-Market's main geothermal grates (reached via a rusted spiral maintenance stair).
 - **Layout & Features:** A colossal, twelve-foot riveted-iron blast bulkhead half-buried in soot and tangled copper piping, with a smaller side-hatch lit by an amber pressure-lamp.
 - **Atmosphere:** Hot, humid, and loud—the deep *thrum-hiss* of Ash-Market's boilers vibrates through the floor grates. Smells of scorched brass and coal-smoke.
+
+## Old Boiler-Gate Interior — Cinder-Mason Service Corridor
+- **Region:** Behind the Old Boiler-Gate blast bulkhead (deadbolted from the inside).
+- **Layout & Features:** Narrow stone-and-copper-pipe service corridor descending beneath Ash-Market's geothermal boilers, lit by dim amber wall-sconces.
+- **Atmosphere:** Warm, quiet compared to the boiler room outside; muffled *thrum* of pipes.
