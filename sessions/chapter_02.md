@@ -13,3 +13,23 @@ Leaning against the iron pillar beside the skiff is **Nia Vance**—and she look
 She spots Pako coming down the stairs and grins.
 
 "Look who actually made the bell. Ready to see what your Cinder-Mason friend at the **Old Boiler-Gate** has to say—or do you want to top off that lantern from my spare canister first?"
+
+---
+
+## Scene 2: The Old Boiler-Gate
+
+> **Pako:** "Let's go to the old boiler gate first. See what we're dealing with."
+
+Nia slings her borrowed pipe-wrench over her shoulder, and together they head past the lower catwalks down a steep, rusted **spiral maintenance stair** tucked beneath Ash-Market's main geothermal grates.
+
+With every turn downward, the air grows thicker, hotter, and louder—filled with the deep *thrum-hiss* of Ash-Market's massive boilers and the tang of scorched brass and coal-smoke.
+
+At the bottom sits **The Old Boiler-Gate**: a colossal, twelve-foot riveted-iron blast bulkhead half-buried in decades of soot and tangled copper piping. Beneath a faintly glowing amber pressure-lamp, **Kaelen Voss** leans against a smaller side-hatch in her soot-black greatcoat.
+
+Only she isn't alone.
+
+Ten paces away by a hissing steam-manifold stands a **broad-shouldered Boiler-Crown Stoker Guild Enforcer** in heavy copper-plated shoulder-guards, resting a massive **pneumatic sledge** across his boots. His eyes are flat and suspicious.
+
+Voss spots Pako and Nia descending the stairs, gives a tiny, almost imperceptible **flick of two fingers** toward the enforcer—*play it cool*—and calls out loudly enough for the man to hear:
+
+"There you are, courier. Thought you'd bring the receipt from Platform 7."

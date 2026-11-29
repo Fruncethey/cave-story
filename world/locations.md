@@ -44,3 +44,8 @@
 - **Layout & Features:** Vast, vaulted subterranean concourse where four rail-lines converge. Lit by hundreds of colored kerosene lanterns; steam rises from geothermal grates and food stalls.
 - **The Red Grate:** A warm, soot-brick corner stall built over a glowing geothermal grate, featuring a huge copper cauldron of spicy **furnace-stew** and iron counter stools.
 - **Atmosphere:** Loud, warm, smells of roasted root-bread, spices, and hot copper. Safe neutral ground.
+
+## Ash-Market Sub-Level — The Old Boiler-Gate
+- **Region:** Sub-level directly beneath Ash-Market's main geothermal grates (reached via a rusted spiral maintenance stair).
+- **Layout & Features:** A colossal, twelve-foot riveted-iron blast bulkhead half-buried in soot and tangled copper piping, with a smaller side-hatch lit by an amber pressure-lamp.
+- **Atmosphere:** Hot, humid, and loud—the deep *thrum-hiss* of Ash-Market's boilers vibrates through the floor grates. Smells of scorched brass and coal-smoke.
