@@ -18,3 +18,4 @@
 - **Cycle 412, Late-Shift (~11:48 PM) — Scene 5:** Pako and Nia depart Mile-Marker 14, racing back through Tunnel 7-B with 12 minutes to midnight. Approaching **Mile 9 Junction**, the Salt-Watchmen's blue-flame brazier is out—the junction ahead is pitch dark.
 - **Cycle 412, Late-Shift (11:58 PM) — Scene 6:** Pako and Nia stop briefly at Mile 9 (finding the Salt-Watchmen gone down `VENT SHAFT 4`) to grab Nia's spare kerosene canister, then race back to **Ash-Market Platform 7** two minutes before midnight.
 - **Cycle 412/413 Transition (12:00 AM Midnight):** Pako admits forgetting to ring the bell; Old Brann warns him to keep quiet around the Guilds *"if she said a word to you."* The midnight bells toll.
+- **Cycle 413, Early Night (~12:05 AM) — Scene 7:** Pako collects his full **300 brass chits**, chains the *Spark-Rat* at Platform 7, and heads up into Ash-Market's Grand Concourse with Nia to **The Red Grate** stew stall.

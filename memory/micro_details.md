@@ -41,3 +41,6 @@
 - **Nia Vance's Background:** Old Brann recognized her surname ("Vance") and noted she used to run the **West Concourse**. He slid a **brass-stamped boiler-hostel voucher** onto the counter for her.
 - **Old Brann's Slip:** When Pako admitted forgetting to ring the bell, Brann warned: *"Keep your mouth shut about it around the Guilds. That goes double if she said a word to you."* (Confirming Brann knows Kaelen Voss is at Mile-Marker 14.)
 - **Nia's Reaction:** Flustered when Pako asked if it was a date; joked that if he's paying, she's ordering *"two bowls of furnace-stew."*
+- **Spark-Rat Parked:** Chained securely to the iron bollard at Ash-Market, Platform 7 (*The Cinder-Spur*).
+- **Pako's Chits:** **300 brass chits** total in pocket after collecting the second half from Old Brann.
+- **Nia's Recovery:** Icy-blue Frostbite-Shock veins on Nia's left wrist are fading in the warmth of *The Red Grate*.

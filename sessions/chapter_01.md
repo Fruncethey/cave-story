@@ -315,3 +315,21 @@ Nia chokes on a laugh, a sudden, unmistakable flush warming her pale cheeks that
 She glances back at the counter, eyeing the second pouch. "Besides... if you're paying with those chits, I'm ordering *two* bowls of furnace-stew."
 
 Behind the grille, Old Brann's brass jaw gives a dry little click (`*tck*`), and he nudges the **150-chit pouch** an inch closer to Pako's elbow. "Take your pay and clear my platform, Mellorama. Both of you."
+
+---
+
+## Scene 7: The Red Grate
+
+> **Pako:** "Alright alright jeez. Impatient old man." *takes his money and secures the Spark-Rat* "I'll see you later Old Brann."
+
+Old Brann lets out a grunt that might almost pass for a farewell and pulls the iron shutter down with a heavy *clank*.
+
+With **300 brass chits** jingling in his pocket and the *Spark-Rat* chained tight to the Platform 7 bollard, Pako follows Nia up the riveted iron stairs into **Ash-Market's Grand Concourse**. Even past midnight, the cavernous junction is alive—strings of amber and crimson lanterns swaying overhead, steam drifting from brass food-stalls, and off-shift Stokers trading rumors over hot mugs.
+
+Nia weaves through the crowd to a cozy, soot-brick corner stall called **The Red Grate**, built right over a glowing geothermal vent where a massive copper cauldron of spicy **furnace-stew** bubbles away.
+
+They slide onto two warm iron stools at the counter. In the steady heat rising from the grate, Nia lets out a long, relieved breath—the icy-blue Frostbite-Shock veins on her left wrist already fading back to normal.
+
+Then she turns to Pako, lowering her voice over the hiss of the cauldron.
+
+"Hey... thanks for actually stopping at Mile 7. Most Runners would've rolled straight past a brick closet." She taps a fingernail lightly against the counter, her grey eyes steady on his. "Also... I saw that Cinder-Mason woman at Mile 14 freeze when she looked at your wrist. Who was she? And why'd she call you *Mellorama* like it meant something?"

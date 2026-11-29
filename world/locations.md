@@ -38,3 +38,9 @@
   - The **iron drop-chute** on the side wall is propped open with a wooden wedge.
   - Faint **bootprints** in the frost lead around to the shack's front door.
 - **Atmosphere & Hazards:** Thin tendrils of **Pale Fog** drift near the ceiling vents; biting cold.
+
+## Ash-Market — Grand Concourse & "The Red Grate" Stew Stall
+- **Region:** Ash-Market (Main Hub Level, up the stairs from Platform 7)
+- **Layout & Features:** Vast, vaulted subterranean concourse where four rail-lines converge. Lit by hundreds of colored kerosene lanterns; steam rises from geothermal grates and food stalls.
+- **The Red Grate:** A warm, soot-brick corner stall built over a glowing geothermal grate, featuring a huge copper cauldron of spicy **furnace-stew** and iron counter stools.
+- **Atmosphere:** Loud, warm, smells of roasted root-bread, spices, and hot copper. Safe neutral ground.
