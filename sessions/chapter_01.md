@@ -243,3 +243,19 @@ The Cinder-Mason woman lowers the humming canister slightly, her eyes widening b
 From somewhere deeper in the Cold Sidings, a faint, metallic whistle echoes through the high ceiling vents. Voss's jaw tightens as she glances over her shoulder into the gloom, then looks straight back at Pako.
 
 "Listen to me, kid—Salt-Watch patrols this yard after the eleventh bell, and neither of us wants to be caught standing under a green lantern. Your mother **didn't** die in that collapse. If you want to know what she actually found in Sector 4-C—and why that bracelet still answers Live-Cinder—meet me at the **Old Boiler-Gate beneath Ash-Market** tomorrow shift. Ask for Voss."
+
+---
+
+## Scene 5: The Return Run
+
+> **Pako:** "Ok. Thanks. Let's go Nia."
+
+Voss gives a single, sharp nod, steps back into the relay shack, and pulls the door shut (`*clack*`). A heartbeat later, the crooked green lantern clicks out behind them.
+
+Nia hops onto the *Spark-Rat*, and Pako guns the drive—rocketing back through the pried-open border-gate into **Tunnel 7-B** as the cold wind whips past his cracked goggles.
+
+By **11:48 PM**—twelve minutes left before the midnight bell—they're closing fast on **Mile 9 Junction** again.
+
+Only this time, there's **no blue-flame glow** blooming ahead in the dark. The junction is pitch black beyond the reach of Pako's own kerosene lantern, which is now down to roughly a **quarter-tank**.
+
+Nia leans forward over the rattle of the wheels, raising her voice just enough to carry over the rails: *"Pako—their brazier's out! Either they bailed, or they're sitting in the dark. Do we coast through with the lantern shuttered, or stop to grab my spare kerosene off my skiff?"*
