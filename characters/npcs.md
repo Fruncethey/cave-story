@@ -13,7 +13,8 @@
 - **Appearance & Voice:** Sharp-eyed girl in an oversized, tattered Runner's slicker, brass pressure-mask pushed up onto her forehead, and a **shallow gash above her left eyebrow** (half-frozen blood). Quick, breathless, slightly raspy voice from the cold.
 - **Ember-Craft:** Carries a portable **Iron Seal** (*Anchor-Seal* — heavy etched iron fluke pendant) around her neck, currently frosted over and dormant.
 - **Current Condition:** Early-to-mid **Frostbite-Shock**—pale, trembling fingers, faint icy-blue veins creeping up her left wrist. Her flint-striker is broken.
-- **Disposition toward Pako:** Warm, bantering, and loyal—just offered to be his official Runner partner (split jobs, split fuel).
+- **Disposition toward Pako:** Warm, bantering, and loyal—official Runner partner (split jobs, split fuel).
+- **Hobbies & Personal Details:** Tinkering with busted rail-bearings; skipping stones across the flooded sump-tanks in the West Concourse.
 - **Current Whereabouts:** Ash-Market Grand Concourse — *The Red Grate* Stew Stall (with Pako).
 
 ## Kaelen Voss (Cinder-Mason / Former Deep-Strata Surveyor)

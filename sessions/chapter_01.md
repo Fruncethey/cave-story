@@ -359,3 +359,11 @@ Nia laughs—a real, bright sound over the clatter of Ash-Market—and clinks th
 She takes a grateful sip of the spicy furnace-stew, real color finally returning to her cheeks in the steady warmth rising from the grate.
 
 Beside the cauldron, the stall-keeper clears his throat and taps his wooden ladle gently on the counter. *"Whenever you two partners are ready—twenty chits."*
+
+> **Pako:** "Wow. This was a lame date. You didn't even tell me about your hobbies."
+
+Nia nearly chokes on her root-bread, glaring sideways at Pako while hiding a grin behind her sleeve.
+
+"Still calling it a date, huh?! Fine—you want hobbies?" She counts them off on her fingers: "Tinkering with busted rail-bearings so they don't snap at Mile 9. Skipping stones across the flooded sump-tanks in the West Concourse. And apparently... punching reckless Stokers in the hand so they can blow up frozen switches."
+
+She sets her empty clay bowl down and nudges Pako's shoulder lightly. "There. Happy? Now pay the man before he charges us extra for hogging his best grate—and tell me where we're meeting tomorrow shift."
