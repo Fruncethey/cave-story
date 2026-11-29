@@ -8,3 +8,9 @@
   - **Pako's Rail-Skiff (*"Spark-Rat"*):** A stripped-down, hand-cranked/kerosene-assisted single-rider rail-cart chained to a bollard at the edge of the track.
 - **Atmosphere:** Smells of hot machine oil, roasted chestnuts from the upper concourse, and damp tunnel stone. Distant train whistles echo through the arches.
 - **Hazards / Notes:** Tunnel 7-B leads toward the outer **Cold Sidings**—the temperature drops sharply 200 yards past the platform.
+
+## Tunnel 7-B (Outer Maintenance Spur — Mile 1 to Mile 7)
+- **Region:** Transition corridor between Ash-Market and The Cold Sidings.
+- **Layout & Features:** Single narrow-gauge iron rail running through a brick-and-riveted-iron arch tunnel. Overhead maintenance bulbs stop working past Mile 3.
+- **Mile 7 Blockade (Current):** A derailed, rusted maintenance handcar sits tilted across the tracks, its glass lantern shattered. To the left, an iron service door stands ajar with a faint blue spark flickering inside.
+- **Atmosphere & Hazards:** Sharp temperature drop; white frost feathers along the rail-ties and pipework. A distant metallic scraping echoes from deeper down the line.

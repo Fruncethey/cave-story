@@ -7,7 +7,7 @@
 - **Mile-Marker 14:** Destination in the Cold Sidings — abandoned relay shack with a green lantern hanging crooked on the hinge. Drop canister in the chute, ring the bell twice, don't stick around.
 
 ## Objects Left Behind / Environmental Changes
-- **Pako's Rail-Skiff (*"Spark-Rat"*):** Chained to the iron bollard at the edge of Platform 7.
+- **Tunnel 7-B, Mile 7:** Derailed rusted maintenance handcar blocking the single rail; shattered glass lantern beside it. Fresh bootprints in the frost leading to an ajar iron service door (left wall) with a faint blue spark inside.
 - **Sealed Tin Canister (Old Brann's Job):** Riveted brass-and-tin courier tube stamped with an unfamiliar three-ringed wax seal; faintly humming inside.
 - **Payment:** 150 brass chits paid upfront (150 more owed on return before midnight).
 

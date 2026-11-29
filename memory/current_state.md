@@ -3,29 +3,29 @@
 *Last Updated: Chapter 1, Scene 1 — Start*
 
 ## Temporal & Environmental State
-- **Cycle / Shift:** Furnace-Cycle 412 — Late-Shift (Ash-Market bells just chimed the 11th hour)
-- **Current Location:** Ash-Market, Platform 7 (*The Cinder-Spur*), outside Old Brann's Dispatch Booth
-- **Ambient Temperature & Atmosphere:** Warm near the concourse vents, cool draft drifting out of Tunnel 7-B; amber lantern light, hiss of pneumatic tubes.
-- **Immediate Threat Level:** Low-to-Moderate (anomalous rush-job from Old Brann)
+- **Cycle / Shift:** Furnace-Cycle 412 — Late-Shift (approx. 11:15 PM)
+- **Current Location:** Tunnel 7-B, Mile 7 (approaching the Cold Sidings)
+- **Ambient Temperature & Atmosphere:** Cold enough to see breath; frost feathering on the rails. Pitch black beyond Pako's kerosene lantern beam.
+- **Immediate Threat Level:** Moderate (blocked track, fresh bootprints, faint blue spark in side service room, distant scraping ahead)
 
 ## Active Characters Present
-- **Pako Mellorama** (Player Character)
-- **Old Brann** (Rail-Dispatcher, inside the booth)
+- **Pako Mellorama** (Player Character, on the *Spark-Rat* rail-skiff)
+- **NPCs Present:** Unknown (fresh bootprints & distant scraping)
 
 ## Physical, Thermal & Emotional State (Pako)
-- **Physical Condition:** Healthy, alert, slight grease smudge on cheekbone.
-- **Body Heat / Frostbite-Shock:** Warm / Baseline.
-- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern half-full; *Relay-Brand* dormant; goggles' left lens has a hairline crack.
-- **Emotional State / Immediate Goal:** Accepted Old Brann's triple-pay rush-job to Mile-Marker 14 (Cold Sidings) before midnight.
+- **Physical Condition:** Healthy, alert.
+- **Body Heat / Frostbite-Shock:** Slightly chilled from tunnel draft, but mother's bracelet is noticeably warm on his left wrist.
+- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern half-full (lit); *Relay-Brand* dormant; goggles' left lens has a hairline crack.
+- **Emotional State / Immediate Goal:** En route to Mile-Marker 14 when the track ahead is blocked at Mile 7.
 
 ## Carried Inventory (Narrative)
-- Mother's braided copper-and-soot-glass bracelet (left wrist — currently faintly warm near the canister)
+- Mother's braided copper-and-soot-glass bracelet (left wrist — warm)
 - **Sealed Tin Canister** (three-ring dark wax seal, faintly humming)
-- **150 Brass Chits** (first half of triple pay from Old Brann; another 150 owed upon return before midnight)
-- Pressurized kerosene lantern (half-full, clipped to belt)
-- Modified rail-wrench (friction-tape grip, slung at hip)
+- **150 Brass Chits**
+- Pressurized kerosene lantern (half-full, lit)
+- Modified rail-wrench (slung at hip)
 - Brass-rimmed goggles (cracked left lens)
 - Copper-pipe coat (sleeves rolled up)
 
 ## Immediate Next Beat
-- Pako prepares to take the *Spark-Rat* into Tunnel 7-B toward Mile-Marker 14 in the Cold Sidings.
+- Pako decides how to handle the derailed handcar blocking Mile 7, the ajar service door with the blue spark, and the scraping sound deeper in the tunnel.

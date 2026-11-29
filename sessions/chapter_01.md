@@ -42,3 +42,21 @@ He slid the brass grille halfway down, leaving only his weathered eyes visible i
 > **Pako:** "Ok. Thanks for the advice."
 
 Brann gives a single, curt nod behind the grille and pulls the iron shutter down with a final *clank*, leaving Platform 7 quiet save for the distant hum of Ash-Market above and the cold draft spilling out of Tunnel 7-B.
+
+---
+
+## Scene 2: Mile 7 Blockade
+
+> **Pako:** "Alright. Through Tunnel 7-B to Mile-Marker Fourteen. You got this. It's an easy trip."
+
+With the **150 brass chits** pocketed and the humming **three-ringed canister** secured, the *Spark-Rat* unchains from the bollard and rolls smoothly onto the spur-track, its iron wheels clacking into the dark mouth of **Tunnel 7-B**.
+
+For the first two miles, flickering amber maintenance bulbs slide past overhead, casting long, rhythmic shadows across damp brick arches. By Mile 3, the bulbs give out entirely. Only the warm golden cone of Pako's pressurized kerosene lantern cuts through the pitch-black corridor now, catching the thin white feathers of frost creeping along the rail-ties and overhead steam-pipes.
+
+His breath mists in the air—yet on his left wrist, his mother's bracelet stays stubbornly, reassuringly warm against his skin, pulsing in quiet tandem with the humming canister.
+
+Then, just as the Mile 7 marker-plate flashes into the lantern's beam, the rails ahead are **blocked**.
+
+A rusted **maintenance handcar** lies derailed and tilted diagonally across the single track, one axle snapped clean, its glass lantern lying shattered in the ballast. In the thin layer of frost beside the wreck, **fresh bootprints** lead straight to a narrow iron **service door** set into the left tunnel wall. The door stands ajar by a few inches—and through the crack, a **faint, irregular blue spark** flickers.
+
+From somewhere further down the pitch-black tunnel ahead, a low, rhythmic *scraping* echoes softly along the iron rails.

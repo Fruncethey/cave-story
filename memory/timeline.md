@@ -5,3 +5,4 @@
 
 ## Chapter 1
 - **Cycle 412, Late-Shift (11th Hour) — Scene 1:** Pako Mellorama arrives at Ash-Market, Platform 7 (*The Cinder-Spur*), where Old Brann offers him a triple-pay rush job into the Cold Sidings carrying a humming, three-ring-sealed canister.
+- **Cycle 412, Late-Shift (~11:15 PM) — Scene 2:** Pako rides the *Spark-Rat* into Tunnel 7-B. At Mile 7, the single rail-line is blocked by a derailed maintenance handcar, with fresh bootprints in the frost leading to an ajar service door and a faint blue spark inside.
