@@ -267,3 +267,19 @@ Nia snorts, though she keeps her eyes pinned on the pitch-black junction rushing
 "Me? No—*you're* the one running on a quarter-tank, genius! If your lantern sputters out before Ash-Market, I'm not pushing your skiff in the dark!"
 
 Twenty yards to the Mile 9 switch. "Seriously though—call it! Shutter and coast straight through, or hit the brake?"
+
+---
+
+## Scene 6: Before the Midnight Bell
+
+> **Pako:** "Meh. My tank never concerned me. We can finish the trip. But if you're soooooo worried then fine let's just get the canister and dip."
+
+Pako pulls the brake lever (`*SCREECH!*`) beside Nia's tilted skiff at Mile 9. The junction is eerily empty—the blue-flame brazier is gone, leaving only a scorched ring in the frost and bootprints disappearing down the `CLOSED — VENT SHAFT 4` siding. Nia hops off, yanks the straps loose on her rear rack, and secures the **intact spare kerosene canister** onto the *Spark-Rat* before vaulting back aboard.
+
+They gun it back through Tunnel 7-B—passing Mile 7's fallen Hollow and the untouched `SECTOR 4-C` tag in the frost—and burst back onto **Ash-Market, Platform 7** at **11:58 PM**, two minutes shy of the midnight bell.
+
+Old Brann's iron shutter slides up with a *clank* before the *Spark-Rat* even finishes coasting to the bollard. The old dispatcher's brass jaw clicks (`*tck*`) once as he drops a second **cloth pouch of 150 brass chits** onto the counter.
+
+"Two minutes to spare," Brann grunts—then his weathered eyes narrow as they land on Nia standing beside the skiff in her torn, frost-rimed slicker.
+
+"I hired one Runner, Mellorama. Who's the stray?"

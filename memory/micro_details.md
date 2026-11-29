@@ -36,3 +36,5 @@
 - **Mile-Marker 14 Anomalies:** Green lantern on the shack hinge is **already lit**; the iron drop-chute is propped open with a wooden wedge; faint bootprints lead inside the shack.
 - **Mile-Marker 14 Delivery:** Pako dropped the three-ringed canister into the wedged-open chute **without ringing the bell twice**; his mother's bracelet cooled slightly once the canister left him.
 - **Kaelen Voss (Mile-Marker 14):** Tall scarred Cinder-Mason in a soot-black greatcoat and brass spectacles. Former survey partner of Pako's mother, **Mira Mellorama** (`M.M.`). Told Pako: *"Your mother didn't die in that collapse."* Invited him to meet at the **Old Boiler-Gate beneath Ash-Market** tomorrow shift and ask for Voss.
+- **Mile 9 Return:** Salt-Watchmen had retreated down the `CLOSED — VENT SHAFT 4` siding. Pako and Nia retrieved the **intact spare kerosene canister** from Nia's broken skiff.
+- **Return to Platform 7:** Arrived at **11:58 PM** (2 minutes before midnight). Old Brann placed the second **150 brass chits** on the counter.
