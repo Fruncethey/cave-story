@@ -19,3 +19,4 @@
 - **Cycle 412, Late-Shift (11:58 PM) — Scene 6:** Pako and Nia stop briefly at Mile 9 (finding the Salt-Watchmen gone down `VENT SHAFT 4`) to grab Nia's spare kerosene canister, then race back to **Ash-Market Platform 7** two minutes before midnight.
 - **Cycle 412/413 Transition (12:00 AM Midnight):** Pako admits forgetting to ring the bell; Old Brann warns him to keep quiet around the Guilds *"if she said a word to you."* The midnight bells toll.
 - **Cycle 413, Early Night (~12:05 AM) — Scene 7:** Pako collects his full **300 brass chits**, chains the *Spark-Rat* at Platform 7, and heads up into Ash-Market's Grand Concourse with Nia to **The Red Grate** stew stall.
+- **Cycle 413, Early Night (~12:15 AM):** Over bowls of furnace-stew at *The Red Grate*, Pako and Nia officially agree to become Runner partners.

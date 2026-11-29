@@ -351,3 +351,11 @@ Nia pauses with her spoon halfway to her mouth, blinking at Pako—then lets out
 "Wait—you actually *want* a 'bum' with a busted skiff as your partner?" She leans one elbow on the warm counter, tilting her head with a sharp, sideways grin. "Look, my skiff's dead at Mile 9, and I owe the West Concourse repair-bay for parts anyway. If you're serious about teaming up—split jobs, split fuel, and you don't ditch me in a brick closet—I'm in."
 
 She lifts her steaming clay bowl slightly like a toast. "Partners, then, Mellorama? Just don't expect me to call you 'boss.'"
+
+> **Pako:** "Did I say you're my grunt? No I said partners. Why would I want you to call me boss, you bum. But yeah. Partners."
+
+Nia laughs—a real, bright sound over the clatter of Ash-Market—and clinks the rim of her clay bowl lightly against Pako's (`*tink*`). "Alright, alright—*partners*, then. And stop calling me a bum, grease-face."
+
+She takes a grateful sip of the spicy furnace-stew, real color finally returning to her cheeks in the steady warmth rising from the grate.
+
+Beside the cauldron, the stall-keeper clears his throat and taps his wooden ladle gently on the counter. *"Whenever you two partners are ready—twenty chits."*
