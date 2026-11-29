@@ -78,3 +78,9 @@ It's a girl—maybe seventeen—huddled inside a cramped brick service alcove. S
 As if on cue, the rhythmic *drag... pause... drag* down Tunnel 7-B **stops**—then resumes twice as fast, heavy metal clattering closer through the dark.
 
 The girl's eyes snap back to Pako's coat, his goggles, and the *Spark-Rat* behind him. "Wait—you're a Runner? Get in here and kill the light, or help me shove that handcar off the rails—*now!*"
+
+> **Pako:** "Huh? Which you want to do both or just one?"
+
+Nia's eyes dart down the pitch-black tunnel, where the *clatter-scrape* of iron on frost is now close enough to vibrate through the soles of their boots.
+
+"Kill the light and get inside—*now!*" she snaps, grabbing the edge of the heavy iron door with her frost-numbed hand, ready to slam it. "Unless you've got enough heat left to fight a **Hollow** dragging a rail-hook!"
