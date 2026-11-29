@@ -233,3 +233,13 @@ A **tall, scarred woman in a soot-black Cinder-Mason's greatcoat** steps onto th
 The woman freezes, her breath catching sharply in the cold air.
 
 *"Wait—that bracelet..."* she says, her voice dropping an octave. *"Mellorama?!"*
+
+> **Pako:** "Hey! Where do you know that name!"
+
+The Cinder-Mason woman lowers the humming canister slightly, her eyes widening behind the brass spectacles as she takes in Pako's face—and the faint, jagged outline of the **Relay-Brand** beneath his fingerless glove.
+
+"I knew it," she breathes, stepping just outside the green lantern's halo onto the frosted ties. "You've got Mira's eyes. I'm **Kaelen Voss**—I surveyed the deep strata with **Mira Mellorama** before the Guilds welded **Sector 4-C** shut."
+
+From somewhere deeper in the Cold Sidings, a faint, metallic whistle echoes through the high ceiling vents. Voss's jaw tightens as she glances over her shoulder into the gloom, then looks straight back at Pako.
+
+"Listen to me, kid—Salt-Watch patrols this yard after the eleventh bell, and neither of us wants to be caught standing under a green lantern. Your mother **didn't** die in that collapse. If you want to know what she actually found in Sector 4-C—and why that bracelet still answers Live-Cinder—meet me at the **Old Boiler-Gate beneath Ash-Market** tomorrow shift. Ask for Voss."
