@@ -66,3 +66,15 @@ From somewhere further down the pitch-black tunnel ahead, a low, rhythmic *scrap
 Listening closely in the quiet after the *Spark-Rat*'s wheels stop spinning, the scraping down the tunnel isn't a train—it's slower, uneven: *drag... pause... drag*, heavy metal grinding across the frozen rail-ties, steadily growing louder.
 
 At the same time, from behind the ajar **service door** on the left, the blue spark gutters again—followed by a muffled, teeth-chattering voice: *"...come on, catch... damn striker..."* and the sharp *click-hiss* of a failing flint.
+
+> **Pako:** *knocks on the door* "Hey! Need any help in there?"
+
+The iron door jerks open another few inches with a rusted shriek. A pair of wide, startled grey eyes lock onto the golden glow of Pako's lantern.
+
+It's a girl—maybe seventeen—huddled inside a cramped brick service alcove. She's wearing an oversized, tattered Runner's slicker with a brass pressure-mask shoved up onto her forehead, and a **shallow, half-frozen gash** cuts just above her left eyebrow. In her trembling, pale fingers she clutches a broken flint-striker; around her neck hangs a heavy, frosted **Iron Seal** etched with an anchor glyph, and faint **icy-blue veins** of early Frostbite-Shock spiderweb up her left wrist.
+
+"Shut—shut that lantern down, idiot!" she hisses, her teeth chattering as she stares past Pako into the dark tunnel. "Are you trying to wave it right to us?!"
+
+As if on cue, the rhythmic *drag... pause... drag* down Tunnel 7-B **stops**—then resumes twice as fast, heavy metal clattering closer through the dark.
+
+The girl's eyes snap back to Pako's coat, his goggles, and the *Spark-Rat* behind him. "Wait—you're a Runner? Get in here and kill the light, or help me shove that handcar off the rails—*now!*"

@@ -6,3 +6,12 @@
 - **Mannerisms:** Constantly taps a grease-stained pocket watch against his palm when nervous. Never looks directly at a Stoker's Cinder-Brand.
 - **Disposition toward Pako:** Gruffly protective, treats Pako like a stray cat who happens to be the fastest courier in the lower grid. Pays fairly, but hates explaining *why* a job is urgent.
 - **Current Whereabouts:** Ash-Market, Platform 7 Dispatch Booth.
+
+## Nia Vance
+- **Role:** Independent Lantern-Runner (currently stranded at Tunnel 7-B, Mile 7)
+- **Age:** 17
+- **Appearance & Voice:** Sharp-eyed girl in an oversized, tattered Runner's slicker, brass pressure-mask pushed up onto her forehead, and a **shallow gash above her left eyebrow** (half-frozen blood). Quick, breathless, slightly raspy voice from the cold.
+- **Ember-Craft:** Carries a portable **Iron Seal** (*Anchor-Seal* — heavy etched iron fluke pendant) around her neck, currently frosted over and dormant.
+- **Current Condition:** Early-to-mid **Frostbite-Shock**—pale, trembling fingers, faint icy-blue veins creeping up her left wrist. Her flint-striker is broken.
+- **Disposition toward Pako:** Startled and desperate; immediately warns him to shutter his lantern because of whatever is scraping down the tunnel.
+- **Current Whereabouts:** Tunnel 7-B, Mile 7 Service Alcove.

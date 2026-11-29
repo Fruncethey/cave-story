@@ -14,3 +14,8 @@
 - **Layout & Features:** Single narrow-gauge iron rail running through a brick-and-riveted-iron arch tunnel. Overhead maintenance bulbs stop working past Mile 3.
 - **Mile 7 Blockade (Current):** A derailed, rusted maintenance handcar sits tilted across the tracks, its glass lantern shattered. To the left, an iron service door stands ajar with a faint blue spark flickering inside.
 - **Atmosphere & Hazards:** Sharp temperature drop; white frost feathers along the rail-ties and pipework. A distant metallic scraping echoes from deeper down the line.
+
+## Tunnel 7-B, Mile 7 Service Alcove
+- **Region:** Tunnel 7-B (Left Wall, Mile 7)
+- **Layout & Features:** Cramped brick maintenance closet behind a heavy iron door. Contains a dead, rusted fuse-box, coiled copper wire, and a frosted concrete floor.
+- **Atmosphere & Hazards:** Freezing cold; no active heater or light.
