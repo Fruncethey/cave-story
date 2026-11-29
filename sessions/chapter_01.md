@@ -305,3 +305,13 @@ Right on cue, the great iron bells of **Ash-Market** begin tolling **midnight**�
 Nia picks up the brass-stamped hostel voucher from the counter, turning it over in her fingers before glancing back at Pako.
 
 "Well, I'm taking the old man's advice before my fingers fall off," she says, nodding toward the warm, lantern-lit stairs leading up into Ash-Market's main concourse. "Hey, spark-boy—you heading straight to your bunk, or are we grabbing a hot meal before you disappear?"
+
+> **Pako:** "Hm. A hot meal sounds nice. Is this like a date? Wow I've never been on a date before."
+
+Nia chokes on a laugh, a sudden, unmistakable flush warming her pale cheeks that has nothing to do with the concourse vents.
+
+"A—a *date*?!" she sputters, crossing her arms and looking away toward the stairs, though the corner of her mouth betrays her. "Don't flatter yourself, grease-face! You literally just blew a Hollow's head off and dragged me out of a brick closet—I'm just making sure my ride doesn't pass out!"
+
+She glances back at the counter, eyeing the second pouch. "Besides... if you're paying with those chits, I'm ordering *two* bowls of furnace-stew."
+
+Behind the grille, Old Brann's brass jaw gives a dry little click (`*tck*`), and he nudges the **150-chit pouch** an inch closer to Pako's elbow. "Take your pay and clear my platform, Mellorama. Both of you."
