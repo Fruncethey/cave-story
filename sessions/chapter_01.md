@@ -167,3 +167,13 @@ Nia blinks at his open palms for half a second—then a crooked, half-frozen gri
 She balls up her right fist, pulls back, and drives two sharp, solid punches straight into Pako's open right palm. *Thwack. Thwack.* Her knuckles are still stiff from the cold, so it's no heavyweight haymaker—but the moment the impacts land, the jagged **Relay-Brand** along Pako's hand and forearm **flares with a steady, tangerine-gold hum**, drinking the kinetic force cleanly without costing a drop of kerosene or body heat.
 
 Nia shakes out her stinging fingers, blowing a quick puff of frost over them, and whispers: "Alright, spark-boy—that's all I've got in the tank without making a racket. We grabbing the spare kerosene off my skiff, or rushing that switch?"
+
+> **Pako:** "Oh we're rushing."
+
+A fierce grin breaks across Nia's frost-bitten face. "Hah! Now you're talking!" She crouches low on the back of the *Spark-Rat*, one hand gripping the frame and the other closing around her **Anchor-Seal**. "You drop the big one or crack the ice—I'll yank the switch-lever the second it's free!"
+
+At that exact moment, the faint tangerine-gold reflection of Pako's charged **Relay-Brand** flickers across the wet brick wall.
+
+The bulkier of the two **Salt-Watch** men—a heavy-set scavenger with a **rivet-driver** slung at his hip—whips his head around. *"Hey—who's on the spur?!"*
+
+Both white-chalk figures scramble up from their blue-flame brazier, reaching for their gear.

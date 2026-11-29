@@ -6,7 +6,7 @@
 - **Cycle / Shift:** Furnace-Cycle 412 — Late-Shift (approx. 11:25 PM; 35 minutes to midnight)
 - **Current Location:** Tunnel 7-B, approaching Mile 9 Junction
 - **Ambient Temperature & Atmosphere:** Freezing; frost-covered rails, pitch black beyond Pako's lantern beam except for a distant blue-flame glow ahead.
-- **Immediate Threat Level:** High (two figures wearing **white-chalk armbands** crouched beside the frozen Mile 9 switch-lever)
+- **Immediate Threat Level:** Combat / Rush Initiated (Salt-Watchmen just spotted the glow and are scrambling for weapons)
 
 ## Active Characters Present
 - **Pako Mellorama** (Player Character, riding the *Spark-Rat*)
