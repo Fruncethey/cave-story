@@ -46,3 +46,4 @@
 - **Nia's Recovery:** Icy-blue Frostbite-Shock veins on Nia's left wrist are fading in the warmth of *The Red Grate*.
 - **The Red Grate Tab:** Two bowls of furnace-stew and root-bread cost **20 brass chits** total.
 - **Nia's Offer:** Nia respected Pako's boundary about his mother and offered to back him up tomorrow shift (*"if you need someone to throw a switch-lever or punch your hands again, you know where to find me"*).
+- **Nia's Partnership Terms:** *"Split jobs, split fuel, and you don't ditch me in a brick closet—I'm in. Just don't expect me to call you 'boss.'"* Also mentioned her skiff is dead at Mile 9 and she owes the West Concourse repair-bay for parts.

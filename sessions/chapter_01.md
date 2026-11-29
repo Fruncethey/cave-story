@@ -343,3 +343,11 @@ Just then, the apron-clad stall-keeper slides two steaming clay bowls of thick, 
 Nia wraps both hands around her warm bowl, letting the steam curl past the shallow gash above her brow.
 
 "Well," she says quietly, looking down into the stew with a small, genuine smile, "whatever you're chasing tomorrow shift... if you need someone to throw a switch-lever or punch your hands again, you know where to find me. Though next time, I'm bringing my own wrench."
+
+> **Pako:** "Aw. So you're not gonna be joining me on my escapades? Well that's too bad. Thought id have you as a partner potentially."
+
+Nia pauses with her spoon halfway to her mouth, blinking at Pako—then lets out a quiet, amused scoff, tapping the **Anchor-Seal** against her collarbone.
+
+"Wait—you actually *want* a 'bum' with a busted skiff as your partner?" She leans one elbow on the warm counter, tilting her head with a sharp, sideways grin. "Look, my skiff's dead at Mile 9, and I owe the West Concourse repair-bay for parts anyway. If you're serious about teaming up—split jobs, split fuel, and you don't ditch me in a brick closet—I'm in."
+
+She lifts her steaming clay bowl slightly like a toast. "Partners, then, Mellorama? Just don't expect me to call you 'boss.'"

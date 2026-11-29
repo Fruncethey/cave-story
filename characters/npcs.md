@@ -13,8 +13,8 @@
 - **Appearance & Voice:** Sharp-eyed girl in an oversized, tattered Runner's slicker, brass pressure-mask pushed up onto her forehead, and a **shallow gash above her left eyebrow** (half-frozen blood). Quick, breathless, slightly raspy voice from the cold.
 - **Ember-Craft:** Carries a portable **Iron Seal** (*Anchor-Seal* — heavy etched iron fluke pendant) around her neck, currently frosted over and dormant.
 - **Current Condition:** Early-to-mid **Frostbite-Shock**—pale, trembling fingers, faint icy-blue veins creeping up her left wrist. Her flint-striker is broken.
-- **Disposition toward Pako:** Startled and desperate; immediately warns him to shutter his lantern because of whatever is scraping down the tunnel.
-- **Current Whereabouts:** Tunnel 7-B, Mile 7 Service Alcove.
+- **Disposition toward Pako:** Warm, bantering, and loyal—just offered to be his official Runner partner (split jobs, split fuel).
+- **Current Whereabouts:** Ash-Market Grand Concourse — *The Red Grate* Stew Stall (with Pako).
 
 ## Kaelen Voss (Cinder-Mason / Former Deep-Strata Surveyor)
 - **Role:** Recipient of Old Brann's three-ringed canister; former survey partner of Pako's mother (**Mira Mellorama**).
