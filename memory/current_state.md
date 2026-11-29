@@ -16,7 +16,7 @@
 ## Physical, Thermal & Emotional State (Pako)
 - **Physical Condition:** Healthy, alert.
 - **Body Heat / Frostbite-Shock:** Warm / Baseline.
-- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **~1/3 full** (lit); *Relay-Brand* dormant; goggles' left lens has a hairline crack.
+- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **~1/3 full** (lit); ***Relay-Brand* CHARGED** (kinetic force banked from Nia's punches—no kerosene or body heat spent); goggles' left lens has a hairline crack.
 - **Emotional State / Immediate Goal:** Reach Mile-Marker 14 via the right-hand track, which requires dealing with the frozen switch-lever—and the two white-chalk figures beside it.
 
 ## Carried Inventory (Narrative)

@@ -159,3 +159,11 @@ Nia ducks low behind Pako's shoulder, keeping her voice barely above a breath.
 "White-chalk armbands... that's **Salt-Watch**," she whispers, eyes narrowing at the two figures by the brazier. "Cold Sidings claim-jumpers. If they spot your canister—or figure out you're running a job past the gate—they won't just wave us through."
 
 She glances from Nia's broken skiff on the left to the ice-crusted switch-lever ahead. "Two ways to play it. One: shutter your lantern, grab the **spare kerosene canister** off my wrecked skiff, and toss something noisy down the `VENT SHAFT 4` tunnel to pull them off the lever. Two: if you've got another blast in that Brand of yours, we hit them hard and fast, melt the ice off the switch, and roll straight through. Your call, Runner."
+
+> **Pako:** "Uh. Got any strength left? I'm gonna need you to punch my hands a bit" *opens both palms in front of her* "I'm uh... outta spare heat. I try to limit body heat usage as much as possible."
+
+Nia blinks at his open palms for half a second—then a crooked, half-frozen grin tugs at the corner of her mouth. "You're kidding me. A kinetic-banker?"
+
+She balls up her right fist, pulls back, and drives two sharp, solid punches straight into Pako's open right palm. *Thwack. Thwack.* Her knuckles are still stiff from the cold, so it's no heavyweight haymaker—but the moment the impacts land, the jagged **Relay-Brand** along Pako's hand and forearm **flares with a steady, tangerine-gold hum**, drinking the kinetic force cleanly without costing a drop of kerosene or body heat.
+
+Nia shakes out her stinging fingers, blowing a quick puff of frost over them, and whispers: "Alright, spark-boy—that's all I've got in the tank without making a racket. We grabbing the spare kerosene off my skiff, or rushing that switch?"
