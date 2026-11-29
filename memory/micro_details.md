@@ -56,3 +56,5 @@
 - **Pako's "Toilet" Excuse:** Told the Guild Enforcer he left his Guild-tag on the toilet; Enforcer primed his pneumatic sledge (`*hiss*`) and ordered Pako back up the stairs to see the Boiler-Crown Inspector.
 - **Pako's Lantern Fuel (Updated):** Dropped to **near-empty** after igniting his *Relay-Brand* at the Old Boiler-Gate (still has the **full spare kerosene canister** from Mile 9).
 - **Kaelen Voss's Gear:** Slammed a glowing **brass Iron Seal** onto the floor grate behind the Guild Enforcer.
+- **Kaelen Voss's Iron Seal:** A brass seal that pins metal/iron-soled boots to floor grates with a crimson-amber pulse.
+- **Pako's *Relay-Brand* (Current):** Holding a **SUPERCHARGED** kinetic charge absorbed directly from the Guild Enforcer's pneumatic sledge.

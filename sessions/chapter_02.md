@@ -63,3 +63,15 @@ The Guild Enforcer flinches half a step as the ember-light flares across his cop
 *"Threatening a Guild Enforcer?! Fine, kid—let's see what that unlicensed Brand's worth!"*
 
 He **swings the massive sledge horizontally** straight toward Pako's ribs. Behind him, **Kaelen Voss** snaps her coat open and slams a glowing **brass Iron Seal** onto the floor grate (`*CLANG!*`), while Nia darts sideways with her pipe-wrench raised: *"Pako—watch the piston!"*
+
+> **Pako:** *catches the sledge, feeling no impact as he absorbs its energy* "Oh wow that really sucks for you. That face you're gonna lose just turned into a head."
+
+The massive iron head of the pneumatic sledge **slams straight into Pako's ignited right palm**—and *stops dead* in midair.
+
+A ring of compressed steam and tangerine-gold sparks bursts outward across the grate, rattling the overhead copper pipes, while Pako doesn't budge an inch. Every ounce of the piston's brutal momentum drains straight into the jagged **Relay-Brand**, turning his right forearm into a blinding, humming conduit of **supercharged kinetic force**.
+
+The Guild Enforcer's eyes go wide behind his soot-smudged visor as his weapon refuses to move. *"Wh—what the hell?!"*
+
+At that exact second, **Kaelen Voss's** brass Iron Seal on the floor grate flares with a dull, resonant pulse (`*THOOM*`), pinning the Enforcer's iron-shod boots flat to the grate so he can't leap back.
+
+"Don't kill him, kid!" Voss snaps, wrenching the side-hatch handle open behind her. "Drop him and get through the hatch before the upper watch hears!"

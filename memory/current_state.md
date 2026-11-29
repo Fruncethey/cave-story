@@ -6,19 +6,19 @@
 - **Cycle / Shift:** Furnace-Cycle 413 — Morning Shift
 - **Current Location:** Ash-Market Sub-Level — **The Old Boiler-Gate**
 - **Ambient Temperature & Atmosphere:** Hot, humid, loud (*thrum-hiss* of overhead boilers); amber pressure-lamp light, smell of scorched brass and coal-smoke.
-- **Immediate Threat Level:** Combat (Guild Enforcer swinging his pneumatic sledge at Pako; Voss slamming an Iron Seal onto the grate behind him)
+- **Immediate Threat Level:** Combat / Advantage Pako (Pako caught the pneumatic sledge and absorbed its energy; Voss's Iron Seal pinned the Enforcer's boots to the grate)
 
 ## Active Characters Present
-- **Pako Mellorama** (Player Character, *Relay-Brand* ignited!)
-- **Nia Vance** (17-year-old Runner partner, darting sideways with her iron pipe-wrench)
-- **Kaelen Voss** (Cinder-Mason, slamming a brass Iron Seal onto the grate behind the Enforcer)
-- **Boiler-Crown Guild Enforcer** (swinging his compressed-air pneumatic sledge at Pako)
+- **Pako Mellorama** (Player Character, holding the stopped sledge—*Relay-Brand* **SUPERCHARGED**)
+- **Nia Vance** (17-year-old Runner partner, pipe-wrench ready)
+- **Kaelen Voss** (Cinder-Mason, maintaining her Iron Seal on the grate)
+- **Boiler-Crown Guild Enforcer** (eyes wide, boots pinned to the floor grate)
 
 ## Physical, Thermal & Emotional State (Pako)
-- **Physical Condition:** Well-rested, adrenaline-charged.
+- **Physical Condition:** Unhurt, adrenaline-charged; right arm humming intensely from the absorbed sledge impact.
 - **Body Heat / Frostbite-Shock:** Warm / Baseline.
-- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **near-empty** (spent fuel igniting the Brand) + **1 full spare kerosene canister**; ***Relay-Brand* IGNITED / LIVE** (tangerine-gold embers crackling); goggles' left lens has a hairline crack.
-- **Emotional State / Immediate Goal:** Enforcer is swinging his pneumatic sledge—Pako can dodge, parry/absorb its kinetic force into his ignited *Relay-Brand*, or blast him!
+- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **near-empty** + **1 full spare kerosene canister**; ***Relay-Brand* SUPERCHARGED** (banked compressed-air sledge impact—ready to discharge!); goggles' left lens has a hairline crack.
+- **Emotional State / Immediate Goal:** Enforcer is pinned and wide open; Voss told Pako not to kill him—just knock him out and get through the hatch!
 
 ## Carried Inventory (Narrative)
 - Mother's braided copper-and-soot-glass bracelet (left wrist)
