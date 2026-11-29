@@ -177,3 +177,17 @@ At that exact moment, the faint tangerine-gold reflection of Pako's charged **Re
 The bulkier of the two **Salt-Watch** men—a heavy-set scavenger with a **rivet-driver** slung at his hip—whips his head around. *"Hey—who's on the spur?!"*
 
 Both white-chalk figures scramble up from their blue-flame brazier, reaching for their gear.
+
+> **Pako:** *blasts a hot wave at the lever* "NIA! NOW.."
+
+Pako drives his right palm forward, unleashing the banked kinetic charge in a **screaming tangerine-gold shockwave**.
+
+*CRACK-HISS!*
+
+The blast slams into the Mile 9 junction, **shattering the thick sheath of ice** off the iron switch-lever in a violent burst of steam and flying ice-shards. The edge of the wave tips the blue-flame brazier sideways, scattering glowing coals across the frost.
+
+Before the steam even clears, Nia vaults off the *Spark-Rat*, boots skidding across the ties, grabs the freed iron lever with both hands, and **yanks it hard to the right** (`*CLANK-LOCK!*`), aligning the rails straight toward Mile-Marker 14.
+
+*"They're taking the spur!"* the bulky Salt-Watchman roars through the steam. He raises a heavy **pneumatic rivet-driver**—*KRAK!*—and fires a glowing iron rivet that **ricochets off the *Spark-Rat*'s front cowling** inches from Pako's boot!
+
+At the same time, the wiry, hooded Salt-Watchman lunges through the steam toward Nia to cut her off from the skiff. Nia pivots, sprints back toward the *Spark-Rat*, and yells: *"Switch is thrown! Punch it, Pako—I'm right behind you!"*

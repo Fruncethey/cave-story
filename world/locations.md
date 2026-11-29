@@ -26,6 +26,6 @@
   - *Right Branch:* Main spur toward the Cold Sidings border-gate and Mile-Marker 14.
   - *Left Branch:* Sagging maintenance siding marked `CLOSED — VENT SHAFT 4`.
 - **Key Objects:**
-  - **Frozen Switch-Lever:** Locked toward the left (`CLOSED`) branch, crusted in thick ice.
+  - **Iron Switch-Lever:** Ice shattered by Pako's *Relay-Brand*; thrown to the **right branch** (toward Mile-Marker 14).
   - **Nia's Abandoned Skiff:** Tilted off the left rail-bed with a sheared right axle bearing; an intact **spare kerosene canister** is strapped to its rear rack.
-- **Atmosphere & Hazards:** Freezing; two figures wearing **white-chalk armbands** are currently crouched beside a portable blue-flame brazier next to the switch-lever.
+- **Atmosphere & Hazards:** Freezing; overturned blue-flame brazier scattering embers; two **Salt-Watch** scavengers actively hostile.

@@ -30,4 +30,5 @@
 - **Nia's Broken Skiff (Mile 9):** Tilted off the left rail-bed with a sheared right axle bearing; has an intact **spare kerosene canister** strapped to its rear rack.
 - **Nia's Stranding:** Nia's skiff threw a bearing two miles further down Tunnel 7-B (around Mile 9), and her flint-striker snapped. She introduced herself as "Nia" and called Pako "grease-face."
 - **Salt-Watch (White-Chalk Armbands):** Per Nia, the white-chalk armband group are Cold Sidings claim-jumpers/scavengers working for whoever sealed off the lower shafts.
-- **Pako's *Relay-Brand* State:** Currently holding a **banked kinetic charge** from Nia punching his open palms (no kerosene or body heat spent).
+- **Pako's *Relay-Brand* State:** **Dormant** (spent Nia's banked kinetic charge shattering the ice on the Mile 9 switch-lever).
+- **Spark-Rat Damage:** Fresh iron-rivet dent on the front cowling from a Salt-Watchman's pneumatic rivet-driver.
