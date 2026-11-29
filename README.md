@@ -32,3 +32,5 @@ This repository serves as the **canonical long-term memory** for our collaborati
 2. **Update After Every Beat:** Whenever meaningful events, discoveries, dialogue promises, or state changes occur, update the corresponding memory files and commit them to `main`.
 3. **Never Drop Small Details:** Anything mentioned in prose—a flickering pressure-mask, a half-empty fuel canister, an NPC's flinch at a specific word, a hairline crack in an Iron Seal—must be logged in `memory/micro_details.md` or the relevant registry.
 4. **Pure Narrative Focus:** No dice rolls, HP bars, or stat blocks. Consequences, injuries, Frostbite-Shock, and gear limitations are handled organically through grounded, emotional, and visual anime-style storytelling.
+5. **Strict Player Agency:** Never speak, decide, or perform actions for Pako Mellorama. Only the player controls Pako.
+6. **Pause for Questions:** When an NPC asks Pako a question, do not move on to another scene or skip past his chance to answer (unless strictly crucial to the story). Always leave space for Pako to respond.
