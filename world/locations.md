@@ -29,3 +29,12 @@
   - **Iron Switch-Lever:** Ice shattered by Pako's *Relay-Brand*; thrown to the **right branch** (toward Mile-Marker 14).
   - **Nia's Abandoned Skiff:** Tilted off the left rail-bed with a sheared right axle bearing; an intact **spare kerosene canister** is strapped to its rear rack.
 - **Atmosphere & Hazards:** Freezing; overturned blue-flame brazier scattering embers; two **Salt-Watch** scavengers actively hostile.
+
+## The Cold Sidings — Mile-Marker 14 (Abandoned Relay Shack)
+- **Region:** The Cold Sidings (beyond the pried-open iron border-gate)
+- **Layout & Features:** A vast, freezing underground rail-yard lined with dead, frost-covered freight cars. Beside the main track sits a crooked, frost-sheathed brick-and-iron relay shack.
+- **Key Details:**
+  - A **green kerosene lantern** hangs crooked on the door hinge—**already lit**.
+  - The **iron drop-chute** on the side wall is propped open with a wooden wedge.
+  - Faint **bootprints** in the frost lead around to the shack's front door.
+- **Atmosphere & Hazards:** Thin tendrils of **Pale Fog** drift near the ceiling vents; biting cold.

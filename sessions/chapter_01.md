@@ -191,3 +191,23 @@ Before the steam even clears, Nia vaults off the *Spark-Rat*, boots skidding acr
 *"They're taking the spur!"* the bulky Salt-Watchman roars through the steam. He raises a heavy **pneumatic rivet-driver**—*KRAK!*—and fires a glowing iron rivet that **ricochets off the *Spark-Rat*'s front cowling** inches from Pako's boot!
 
 At the same time, the wiry, hooded Salt-Watchman lunges through the steam toward Nia to cut her off from the skiff. Nia pivots, sprints back toward the *Spark-Rat*, and yells: *"Switch is thrown! Punch it, Pako—I'm right behind you!"*
+
+---
+
+## Scene 4: Mile-Marker 14
+
+> **Pako:** "OK OK OK." *starts the skiff* "I HOPE YOURE ON..."
+
+The *Spark-Rat* lurches forward onto the right-hand spur, iron wheels screeching as sparks spit off the frozen rails. Behind them, the hooded Salt-Watchman swipes at Nia's coat—missing by an inch as she leaps, her fingers clamping onto the *Spark-Rat*'s rear grab-bar. Her boots skid across the frozen ballast for three heart-stopping yards before she hauls herself onto the back deck, tearing the hem of her slicker.
+
+*KRAK-PING!* A second iron rivet sparks off the rail behind them, swallowed by the dark as the *Spark-Rat* rockets down the spur—leaving the Salt-Watchmen and the spare kerosene canister at Mile 9 behind.
+
+Two miles later, the brick tunnel opens through a **tall, rusted iron border-gate**, its heavy blast-doors pried halfway apart and draped in icicles. Beyond it lies **The Cold Sidings**: a vast, cavernous underground rail-yard where dead freight cars sit like frozen whales in the gloom, and thin, ghostly tendrils of **Pale Fog** drift lazily along the high ceiling vents.
+
+As Mile-Marker 12 and 13 blur past, the **three-ringed canister** hums louder against Pako's gear—and his **mother's bracelet** warms steadily against his left wrist.
+
+At **11:38 PM**—twenty-two minutes to midnight—the *Spark-Rat* coasts to a stop beside **Mile-Marker 14**: a crooked, frost-sheathed **abandoned relay shack** next to the dead tracks.
+
+A **green kerosene lantern** hangs crooked on the door hinge, just like Old Brann said. Except it's **already lit**, casting a sickly emerald glow across the frost. The **iron drop-chute** on the side wall is propped open with a wooden wedge, and faint **bootprints** in the frost lead straight around to the shack's front door.
+
+Nia hops off the back, breath misting white as she eyes the lit green lantern. "Uh... Pako? Thought you said this shack was supposed to be abandoned."

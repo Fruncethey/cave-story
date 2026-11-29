@@ -32,3 +32,5 @@
 - **Salt-Watch (White-Chalk Armbands):** Per Nia, the white-chalk armband group are Cold Sidings claim-jumpers/scavengers working for whoever sealed off the lower shafts.
 - **Pako's *Relay-Brand* State:** **Dormant** (spent Nia's banked kinetic charge shattering the ice on the Mile 9 switch-lever).
 - **Spark-Rat Damage:** Fresh iron-rivet dent on the front cowling from a Salt-Watchman's pneumatic rivet-driver.
+- **Mile 9 Escape Details:** Left the spare kerosene canister on Nia's broken skiff behind at Mile 9; Nia's slicker hem got scuffed/torn during her running leap onto the *Spark-Rat*.
+- **Mile-Marker 14 Anomalies:** Green lantern on the shack hinge is **already lit**; the iron drop-chute is propped open with a wooden wedge; faint bootprints lead inside the shack.
