@@ -6,19 +6,19 @@
 - **Cycle / Shift:** Furnace-Cycle 413 — Morning Shift
 - **Current Location:** Ash-Market Sub-Level — **The Old Boiler-Gate**
 - **Ambient Temperature & Atmosphere:** Hot, humid, loud (*thrum-hiss* of overhead boilers); amber pressure-lamp light, smell of scorched brass and coal-smoke.
-- **Immediate Threat Level:** Tense / Watchful (a Boiler-Crown Stoker Guild Enforcer is standing near Voss—Voss just gave Pako a subtle *play it cool* signal)
+- **Immediate Threat Level:** Combat (Guild Enforcer swinging his pneumatic sledge at Pako; Voss slamming an Iron Seal onto the grate behind him)
 
 ## Active Characters Present
-- **Pako Mellorama** (Player Character, arriving at the bottom of the spiral stairs)
-- **Nia Vance** (17-year-old Runner partner, beside Pako with her borrowed iron pipe-wrench)
-- **Kaelen Voss** (Cinder-Mason, leaning by the side-hatch)
-- **Boiler-Crown Guild Enforcer** (broad-shouldered, copper-plated shoulder-guards, pneumatic sledge)
+- **Pako Mellorama** (Player Character, *Relay-Brand* ignited!)
+- **Nia Vance** (17-year-old Runner partner, darting sideways with her iron pipe-wrench)
+- **Kaelen Voss** (Cinder-Mason, slamming a brass Iron Seal onto the grate behind the Enforcer)
+- **Boiler-Crown Guild Enforcer** (swinging his compressed-air pneumatic sledge at Pako)
 
 ## Physical, Thermal & Emotional State (Pako)
-- **Physical Condition:** Well-rested, healthy.
+- **Physical Condition:** Well-rested, adrenaline-charged.
 - **Body Heat / Frostbite-Shock:** Warm / Baseline.
-- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **~1/4 full** + **1 full spare kerosene canister**; *Relay-Brand* dormant; goggles' left lens has a hairline crack.
-- **Emotional State / Immediate Goal:** Voss is playing along in front of a Guild Enforcer—Pako decides how to respond to her cover line (*"Thought you'd bring the receipt from Platform 7"*).
+- **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **near-empty** (spent fuel igniting the Brand) + **1 full spare kerosene canister**; ***Relay-Brand* IGNITED / LIVE** (tangerine-gold embers crackling); goggles' left lens has a hairline crack.
+- **Emotional State / Immediate Goal:** Enforcer is swinging his pneumatic sledge—Pako can dodge, parry/absorb its kinetic force into his ignited *Relay-Brand*, or blast him!
 
 ## Carried Inventory (Narrative)
 - Mother's braided copper-and-soot-glass bracelet (left wrist)

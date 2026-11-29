@@ -53,3 +53,13 @@ The Guild Enforcer's brow lowers into an unimpressed slab of iron. "The... *toil
 His thumb clicks the air-valve on his pneumatic sledge (`*hiss*`). "Cute, kid. Turn around, hands where I can see 'em, and walk back up those stairs. The Boiler-Crown Inspector can ask you where you got that unlicensed Brand."
 
 Behind him, **Kaelen Voss** subtly shifts her stance—one gloved hand slipping inside her soot-black coat toward an **Iron Seal** at her belt—murmuring just loud enough for Pako and Nia to hear: *"Easy. Don't swing unless he swings first."*
+
+> **Pako:** "Uh look mister. I'm not turning around and showing my ass to anyone." *grabs kerosene and ignites his Brand* "So like, unless you wanna walk around without a face, I suggest you get outta here."
+
+A splash of kerosene from Pako's quarter-full lantern—leaving it running on fumes—hits his right hand and **erupts**. Molten tangerine-gold light crawls up the jagged circuit of his **Relay-Brand**, crackling against the humid boiler air.
+
+The Guild Enforcer flinches half a step as the ember-light flares across his copper shoulder-guards, then sets his jaw and **hefts the heavy pneumatic sledge with both hands**. Its compressed-air piston whines (`*WHIRR-CLACK!*`).
+
+*"Threatening a Guild Enforcer?! Fine, kid—let's see what that unlicensed Brand's worth!"*
+
+He **swings the massive sledge horizontally** straight toward Pako's ribs. Behind him, **Kaelen Voss** snaps her coat open and slams a glowing **brass Iron Seal** onto the floor grate (`*CLANG!*`), while Nia darts sideways with her pipe-wrench raised: *"Pako—watch the piston!"*

@@ -54,3 +54,5 @@
 - **Old Boiler-Gate Cover:** Kaelen Voss is being watched by a **Boiler-Crown Guild Enforcer** (copper-plated shoulder-guards, pneumatic sledge). She gave Pako a subtle two-finger *play-it-cool* flick and said: *"There you are, courier. Thought you'd bring the receipt from Platform 7."*
 - **Guild Enforcer's Challenge:** Spotted the edge of Pako's *Relay-Brand* and demanded: *"Name and Guild-tag, kid."*
 - **Pako's "Toilet" Excuse:** Told the Guild Enforcer he left his Guild-tag on the toilet; Enforcer primed his pneumatic sledge (`*hiss*`) and ordered Pako back up the stairs to see the Boiler-Crown Inspector.
+- **Pako's Lantern Fuel (Updated):** Dropped to **near-empty** after igniting his *Relay-Brand* at the Old Boiler-Gate (still has the **full spare kerosene canister** from Mile 9).
+- **Kaelen Voss's Gear:** Slammed a glowing **brass Iron Seal** onto the floor grate behind the Guild Enforcer.

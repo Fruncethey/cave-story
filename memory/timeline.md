@@ -25,3 +25,4 @@
 ## Chapter 2
 - **Cycle 413, Morning Bell (6th Hour) — Scene 1:** Pako meets Nia at **Platform 7** (*The Cinder-Spur*). Recovered from Frostbite-Shock and carrying a borrowed pipe-wrench, she's ready to head with him to the **Old Boiler-Gate beneath Ash-Market** to meet **Kaelen Voss**.
 - **Cycle 413, Morning Shift — Scene 2:** Pako and Nia descend beneath Ash-Market to **The Old Boiler-Gate**, finding **Kaelen Voss** watched by a **Boiler-Crown Stoker Guild Enforcer**. Voss signals Pako to play it cool.
+- **Cycle 413, Morning Shift — Combat at Old Boiler-Gate:** Pako ignites his *Relay-Brand* with kerosene and refuses to stand down; the Guild Enforcer swings his pneumatic sledge while Kaelen Voss slams an Iron Seal onto the grate behind him.
