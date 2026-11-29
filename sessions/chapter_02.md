@@ -97,3 +97,33 @@ Voss stoops to snatch her brass Iron Seal off the grate, then waves Pako and Nia
 They stand in a narrow, amber-lit **stone-and-copper-pipe service corridor** descending beneath Ash-Market. Voss turns to Pako, adjusting her brass spectacles in the warm sconce light.
 
 "Alright, Mellorama. You've got your mother's grit—and then some. You wanted to know what happened in **Sector 4-C**? Walk with me, and keep your eyes open."
+
+---
+
+## Scene 3: The Forge-Vault
+
+> **Pako:** "I do wanna know."
+
+Voss nods once and leads them down the copper-pipe corridor into a **quiet, vaulted stone workshop** tucked deep beneath Ash-Market's boilers. Shelves of etched Iron Seals and glass jars of faintly pulsing **Live-Cinder** line the walls, casting a warm, breathing glow over a long iron drafting table.
+
+Sitting in the center of the table is the **three-ringed tin canister** Pako delivered last night—now unsealed. Resting inside its copper cradle is a **shard of pure, pale-blue-and-gold Live-Cinder**, humming with a steady, heartbeat-like pulse.
+
+The moment Pako steps near the table, **his mother's bracelet (`M.M.`) grows unmistakably warm** against his left wrist—and the remaining kinetic charge inside his **Relay-Brand** vibrates softly beneath his skin.
+
+Voss pulls a **charred, half-melted survey map of Sector 4-C** across the iron table and taps a red-circled shaft deep beneath The Cold Sidings.
+
+"Three years ago, your mother and I weren't just mapping geothermal vents," Voss says quietly. "Mira found a **living vein** down in Sector 4-C—a **Core-Cinder** older than the Furnace-Web itself. It didn't just burn without oxygen, Pako. **It pushed back the Pale Fog.**"
+
+Nia's breath catches beside him.
+
+"When we reported it to the Boiler-Crown Stoker Guild," Voss continues, her voice hardening, "they didn't send miners. They sent **weld-crews**—and **Salt-Watch** mercenaries—to seal Sector 4-C from the outside while Mira was still down there. Your mother bought me thirty seconds to get out through an air-duct. Before the blast-doors slammed shut, she shoved her **bracelet** into a courier-chute—and the **Core-Cinder** surged through the pipes straight into you."
+
+Voss looks straight at Pako's right forearm.
+
+"That's why your **Relay-Brand** manifested that night. No Cinder-Mason burned it into you. **Mira sent it to you**—so you'd have the heat to survive what's coming."
+
+For a beat, the only sound in the vault is the soft *hum* of the pale-blue-and-gold shard.
+
+Nia looks from the shard to Pako, stunned. *"Wait... so she's still down there?"*
+
+"If the Core-Cinder's still burning, she's alive," Voss says, resting one gloved hand beside the unsealed canister. "And this shard you brought me? It's the **ignition-key** to crack Sector 4-C open again—from the **Deep Stacks** side."

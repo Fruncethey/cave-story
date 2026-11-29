@@ -4,20 +4,20 @@
 
 ## Temporal & Environmental State
 - **Cycle / Shift:** Furnace-Cycle 413 — Morning Shift
-- **Current Location:** Inside **The Old Boiler-Gate** — Cinder-Mason Service Corridor
-- **Ambient Temperature & Atmosphere:** Warm, quiet stone-and-copper-pipe corridor lit by amber wall-sconces; heavy hatch deadbolted behind them.
-- **Immediate Threat Level:** Low / Safe (Guild Enforcer knocked out cold outside)
+- **Current Location:** **Cinder-Mason Forge-Vault** (beneath the Old Boiler-Gate)
+- **Ambient Temperature & Atmosphere:** Warm, quiet stone workshop; jars of pulsing Live-Cinder, smell of hot copper and old ink.
+- **Immediate Threat Level:** Safe / Major Revelation
 
 ## Active Characters Present
 - **Pako Mellorama** (Player Character)
-- **Nia Vance** (17-year-old Runner partner, carrying her borrowed iron pipe-wrench)
-- **Kaelen Voss** (Cinder-Mason, leading the way down the corridor)
+- **Nia Vance** (17-year-old Runner partner, stunned by Voss's story)
+- **Kaelen Voss** (Cinder-Mason, standing beside the drafting table with the unsealed canister and Sector 4-C map)
 
 ## Physical, Thermal & Emotional State (Pako)
 - **Physical Condition:** Unhurt, alert.
-- **Body Heat / Frostbite-Shock:** Warm / Baseline.
+- **Body Heat / Frostbite-Shock:** Warm / Baseline; **mother's bracelet (`M.M.`) is noticeably warm** near the Live-Cinder shard on the table.
 - **Ember-Craft Fuel / Gear Integrity:** Kerosene lantern **near-empty** + **1 full spare kerosene canister**; ***Relay-Brand* CHARGED (~7/8ths of sledge kinetic energy remaining)**; goggles' left lens has a hairline crack.
-- **Emotional State / Immediate Goal:** Inside the Old Boiler-Gate with Nia and Kaelen Voss—about to learn the truth about **Sector 4-C** and **Mira Mellorama**.
+- **Emotional State / Immediate Goal:** Just learned that **Mira Mellorama** was sealed inside **Sector 4-C** on purpose after finding a **Core-Cinder** that pushes back the Pale Fog—and that Mira herself sent Pako's *Relay-Brand* to him.
 
 ## Carried Inventory (Narrative)
 - Mother's braided copper-and-soot-glass bracelet (left wrist)

@@ -54,3 +54,10 @@
 - **Region:** Behind the Old Boiler-Gate blast bulkhead (deadbolted from the inside).
 - **Layout & Features:** Narrow stone-and-copper-pipe service corridor descending beneath Ash-Market's geothermal boilers, lit by dim amber wall-sconces.
 - **Atmosphere:** Warm, quiet compared to the boiler room outside; muffled *thrum* of pipes.
+
+## Cinder-Mason Forge-Vault (Beneath Old Boiler-Gate)
+- **Region:** End of the Cinder-Mason service corridor beneath Ash-Market.
+- **Layout & Features:** Quiet, vaulted stone workshop lined with etched Iron Seals, glass jars of pulsing Live-Cinder, and a long iron drafting table.
+- **Key Objects:**
+  - The **unsealed three-ringed canister** (delivered by Pako), holding a **pale-blue-and-gold Live-Cinder shard** in a copper cradle.
+  - A **charred, half-melted survey map of Sector 4-C**.
