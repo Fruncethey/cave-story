@@ -8,3 +8,4 @@
 - **Cycle 412, Late-Shift (~11:15 PM) — Scene 2:** Pako rides the *Spark-Rat* into Tunnel 7-B. At Mile 7, the single rail-line is blocked by a derailed maintenance handcar, with fresh bootprints in the frost leading to an ajar service door and a faint blue spark inside.
 - **Cycle 412, Late-Shift (~11:16 PM):** Pako knocks on the Mile 7 service door and meets **Nia Vance**, a stranded 17-year-old Lantern-Runner suffering from Frostbite-Shock. The scraping sound down Tunnel 7-B speeds up.
 - **Cycle 412, Late-Shift (~11:17 PM):** Pako stands his ground at Mile 7. A **Hollow** in tattered rail-worker gear—wearing a faded **white-chalk armband**—emerges from the dark and lunges at Pako with a heavy iron rail-hook.
+- **Cycle 412, Late-Shift (~11:18 PM):** Pako ignites his *Relay-Brand* with kerosene and blasts the Hollow backward into the derailed handcar, neutralizing it. A dented brass tag stamped `SECTOR 4-C` falls from its coat.

@@ -25,3 +25,5 @@
 - **Nia Vance's Warning:** *"Shut that lantern down, idiot! It's right behind—"* and *"Get in here or help me move that handcar—now!"*
 - **Approaching Threat (Mile 7):** Per Nia, a **Hollow** dragging a rail-hook is charging up Tunnel 7-B toward their light.
 - **Mile 7 Hollow Details:** Wearing tattered Boiler-Crown rail-worker gear and a **faded white-chalk armband** on its left arm; wielding a heavy, jagged iron **rail-hook**; silent, frost-crusted face with no breath mist.
+- **Pako's Lantern Fuel:** Dropped from half-full (~50%) to **~1/3 full** after igniting his *Relay-Brand* at Mile 7.
+- **Dented Brass Tag (`SECTOR 4-C`):** Dropped from the neutralized Hollow's coat pocket onto the frosted ballast near Pako's boots.

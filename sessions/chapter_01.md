@@ -102,3 +102,17 @@ Pako ducks cleanly beneath the whistling iron arc. The heavy rail-hook **slams i
 For a split second, the jagged hook **wedges deep into the masonry**, stalling the Hollow's momentum as its stiff shoulders jerk to yank it free. In the amber lantern light, the **faded white-chalk armband** stands out starkly against its rime-crusted sleeve—and a faint, rhythmic *hum* from the three-ringed canister on Pako's gear seems to answer the heat-starved thing's presence.
 
 From the crack of the doorway, Nia breathes out sharply: *"Its hook's stuck—hit it before it rips free!"*
+
+> **Pako:** *uses kerosene from his pocket to ignite his Brand* "Alright. Let's see you take an explosion to the face!"
+
+Kerosene splashes across the jagged glyph on Pako's right hand and *catches*. Molten tangerine-gold light flares up his forearm, leaving bright ember afterimages as he drives his palm straight forward—capturing the thermal snap of the fuel and the lingering vibration of the wedged rail-hook, then discharging it all at once.
+
+*BOOM!*
+
+A blinding shockwave of sparks and superheated air erupts point-blank into the Hollow's frost-crusted face. The blast rips the rail-hook clean out of the brick wall and hurls the creature backward down the rails, slamming it into the tilted maintenance handcar with a deafening metallic *CLANG*. The Hollow slumps motionless in a cloud of gray ash and shattered rime, its faded **white-chalk armband** half-torn and fluttering in the draft.
+
+The heavy impact shoves the derailed handcar a couple of feet sideways—still partially across the rail, though no longer wedged as tightly. From the Hollow's torn coat pocket, a **small, dented brass tag** skitters across the frost and stops near Pako's boot, stamped with the faint lettering: **`SECTOR 4-C`**.
+
+Behind him, Nia pushes the iron door open, staring wide-eyed at the fading ember-glow along Pako's forearm.
+
+"Whoa... okay," she breathes, hugging her arms as a violent shiver runs through her; the icy-blue veins on her left wrist pulse faintly in the dim light. "Remind me never to get on your bad side. That blast was loud enough to wake half the Cold Sidings. If we're moving—we need to move *now*."
