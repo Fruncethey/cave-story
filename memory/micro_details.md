@@ -61,3 +61,5 @@
 - **Boiler-Gate Enforcer:** Knocked unconscious outside the Old Boiler-Gate with a dented brass visor; hatch deadbolted behind him.
 - **The Three-Ringed Canister Contents:** Unsealed on Voss's drafting table—contains a **pale-blue-and-gold Live-Cinder shard** in a copper cradle (the "ignition-key" to open Sector 4-C from the **Deep Stacks** side).
 - **The Truth of Sector 4-C:** Mira Mellorama discovered a **Core-Cinder** that pushes back **The Pale Fog**. Boiler-Crown's Stoker Guild and **Salt-Watch** sealed Sector 4-C with Mira still inside. Mira sent her bracelet (`M.M.`) through a courier-chute and the Core-Cinder surge manifested Pako's *Relay-Brand* that night.
+- **Voss's Loadout:** Carrying the **pale-blue-and-gold Live-Cinder shard** sealed in its copper travel-cradle, the **charred Sector 4-C map**, and a pressurized arc-lantern.
+- **Upper Alarm:** A mechanical horn (`*BWAAAAMP!*`) sounded from the upper levels just as the diving-bell lift reached Deep Stacks Transfer Landing 3.

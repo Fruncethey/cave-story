@@ -61,3 +61,8 @@
 - **Key Objects:**
   - The **unsealed three-ringed canister** (delivered by Pako), holding a **pale-blue-and-gold Live-Cinder shard** in a copper cradle.
   - A **charred, half-melted survey map of Sector 4-C**.
+
+## The Deep Stacks — Transfer Landing 3
+- **Region:** Lower geothermal strata beneath Ash-Market (reached via the Forge-Vault's hidden diving-bell lift).
+- **Layout & Features:** Iron catwalk suspended over a vast, ember-lit bore-cavern. Raw veins of Live-Cinder pulse in the basalt walls; distant mining cranes groan on overhead rails.
+- **Atmosphere & Hazards:** Sweltering heat, smells of sulfur, hot iron, and ozone. Boiler-Crown Shift Patrols guard the transfer catwalks.

@@ -139,3 +139,23 @@ She taps the copper cradle holding the **pale-blue-and-gold Live-Cinder shard**.
 Beside Pako, Nia steps a half-pace closer, resting her borrowed pipe-wrench against her shoulder. "Hey. Remember what we said last night—*partners*. Wherever you're going, I'm coming."
 
 Voss looks at Pako, waiting. "So what's your call, Mellorama? Are you coming down into the Deep Stacks with me?"
+
+---
+
+## Scene 4: Descent to the Deep Stacks
+
+> **Pako:** "Yeah sure. I don't see why not"
+
+Voss cracks a brief, grim smile. She seals the **pale-blue-and-gold Live-Cinder shard** inside its cushioned copper travel-cradle, folds the charred Sector 4-C map into her greatcoat, and pulls a heavy pressurized arc-lantern off the shelf.
+
+In the far corner of the Forge-Vault, she hauls up a concealed iron floor-grate, revealing a **riveted-iron diving-bell service-lift** suspended over a black, sweltering vertical shaft. The three of them step onto the grated cage, and Voss throws the brass brake-lever (`*CLANK—WHIRRRR!*`).
+
+As the lift plunges downward, the air turns **thick and sweltering**, tasting of sulfur, hot iron, and ozone. Through the peep-slits, vast ember-lit caverns open below: raw veins of **Live-Cinder** pulsing like orange-red arteries in the black basalt walls, while distant mining cranes groan along high iron rails. On Pako's left wrist, his mother's bracelet warms faintly in answer to the deep-earth heat.
+
+With a heavy jolt, the diving-bell locks onto **Deep Stacks — Transfer Landing 3**.
+
+At that exact second, a deep mechanical alarm horn (`*BWAAAAMP!*`) booms down the main shaft from above—someone just found the unconscious Enforcer at the Old Boiler-Gate.
+
+Twenty-five yards ahead along the iron catwalk leading toward the **Sector 4-C Back-Shaft**, a **two-man Boiler-Crown Shift Patrol** in copper Guild-helmets turns sharply toward the clanking lift, raising **pressurized harpoon-rifles**.
+
+*"Hold it! Who's on the Mason-lift?!"* one of them barks over the hiss of the caverns.
