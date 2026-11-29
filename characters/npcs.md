@@ -15,3 +15,9 @@
 - **Current Condition:** Early-to-mid **Frostbite-Shock**—pale, trembling fingers, faint icy-blue veins creeping up her left wrist. Her flint-striker is broken.
 - **Disposition toward Pako:** Startled and desperate; immediately warns him to shutter his lantern because of whatever is scraping down the tunnel.
 - **Current Whereabouts:** Tunnel 7-B, Mile 7 Service Alcove.
+
+## Tall Cinder-Mason Woman (Mile-Marker 14)
+- **Role:** Unknown recipient of Old Brann's three-ringed canister (appears to be a **Cinder-Mason**).
+- **Appearance & Voice:** Tall, scarred woman in a soot-black Cinder-Mason's greatcoat and brass spectacles. Low, sharp voice.
+- **Key Detail:** Immediately recognized Pako's mother's braided copper-and-soot-glass bracelet and called out *"Mellorama?!"*
+- **Current Whereabouts:** Mile-Marker 14 Relay Shack doorway.

@@ -221,3 +221,15 @@ From inside the shack, a heavy iron latch snaps open (`*shk-clack*`).
 *"...No bell?"* a low, muffled voice calls from behind the door. *"Wait—who's out there? Did Brann send a kid?"*
 
 A tall silhouette shifts behind the frosted glass pane as the door handle begins to turn. Nia is already stepping back onto the *Spark-Rat*'s rear deck, whispering fast: *"Pako—someone's coming out! We rolling or what?!"*
+
+> **Pako:** "Ok. Help me flip the skiff then we'd dip. Quickly cmon"
+
+Nia doesn't hesitate—she grabs the rear frame beside Pako, and together they heave the lightweight *Spark-Rat* off the rails, spin it 180 degrees in a spray of frost, and drop its iron wheels back onto the track (`*CLANG!*`) facing back toward Tunnel 7-B.
+
+At that exact instant, the shack door swings wide, spilling green-tinted lantern light across the snow-like rime.
+
+A **tall, scarred woman in a soot-black Cinder-Mason's greatcoat** steps onto the threshold, holding the **three-ringed canister** in one gloved hand, her eyes narrowing behind brass spectacles. For a split second her gaze sweeps past Nia, past the *Spark-Rat*, and locks straight onto **Pako's left wrist**—where his mother's braided copper-and-soot-glass bracelet catches the green light.
+
+The woman freezes, her breath catching sharply in the cold air.
+
+*"Wait—that bracelet..."* she says, her voice dropping an octave. *"Mellorama?!"*
