@@ -38,3 +38,7 @@ Brann's brass jaw clicked (`*tck*`) once, a sound half-relief, half-warning. Wit
 "Don't drop it, and don't crack the wax," Brann muttered, lowering his voice so it wouldn't carry past the booth. "Watch the switch-lever at **Mile 9**—it's been frozen stiff since Tuesday. And Mellorama... if you see anyone wearing a **white-chalk armband** near the border-gate, keep your lantern shuttered and roll right past. Midnight. Don't make me write you off the board."
 
 He slid the brass grille halfway down, leaving only his weathered eyes visible in the slit, watching to see Pako off.
+
+> **Pako:** "Ok. Thanks for the advice."
+
+Brann gives a single, curt nod behind the grille and pulls the iron shutter down with a final *clank*, leaving Platform 7 quiet save for the distant hum of Ash-Market above and the cold draft spilling out of Tunnel 7-B.
